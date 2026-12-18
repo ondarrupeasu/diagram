@@ -25,6 +25,10 @@ import ShowInfoPanel from "./ShowInfoPanel";
 import CsvImportWizard from "./CsvImportWizard";
 import SignalColorPanel from "./SignalColorPanel";
 import { useTheme } from "../hooks/useTheme";
+import { CheckButton } from "../diagrams/CheckPanel";
+import { EXAMPLE_IDS, openExample } from "../diagrams/examples";
+import { useCheck } from "../diagrams/state";
+import { TEXTS } from "../diagrams/texts";
 
 // ─── Menu data types ─────────────────────────────────────────────
 
@@ -600,10 +604,12 @@ export default function MenuBar() {
   }, []);
 
   const closeMenu = () => setOpenMenu(null);
+  const checkLang = useCheck((s) => s.lang);
 
   const menus: Record<string, MenuEntry[]> = {
     File: [
       { type: "item", label: "New", onClick: handleNew },
+      ...EXAMPLE_IDS.map((id): MenuEntry => ({ type: "item", label: TEXTS[checkLang].ui[id], onClick: () => void openExample(id, checkLang) })),
       { type: "separator" },
       { type: "item", label: "Save", shortcut: "Ctrl+S", onClick: handleSave },
       { type: "item", label: "Save As...", shortcut: "Ctrl+Shift+S", onClick: handleSaveAs },
@@ -916,6 +922,7 @@ export default function MenuBar() {
           </button>
           <div className="w-px h-5 bg-[var(--color-border)] mx-1" />
           <AlignmentMenu />
+          <CheckButton />
           <div className="w-px h-5 bg-[var(--color-border)] mx-1" />
           <button
             onClick={toggleTheme}

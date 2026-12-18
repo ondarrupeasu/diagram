@@ -15,6 +15,7 @@ import { isBuiltinSignal, isKnownSignal, signalCssColor } from "../typeRegistry"
 import { useTypeRegistryVersion } from "../hooks/useTypeRegistryVersion";
 import { DEFAULT_LINE_WIDTH, effectiveLineWidth } from "../lineWidth";
 import { enterStubLink, leaveStubLink, useStubHover } from "../stubHover";
+import SignalFlow from "../diagrams/SignalFlow";
 
 function OffsetEdgeComponent({
   id,
@@ -786,6 +787,7 @@ function OffsetEdgeComponent({
             : interactionWidth
         }
       />
+      <SignalFlow id={id} path={edgePath} color={style?.stroke} />
       {edgeLabelsPortal}
       {debugLabel}
     </>

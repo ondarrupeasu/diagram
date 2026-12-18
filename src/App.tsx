@@ -41,6 +41,7 @@ import SelfConnectionDialog from "./components/SelfConnectionDialog";
 import PortEditConflictDialog from "./components/PortEditConflictDialog";
 import DeviceSwapDialog from "./components/DeviceSwapDialog";
 import MobileGate from "./components/MobileGate";
+import CheckPanel from "./diagrams/CheckPanel";
 import ToastContainer from "./components/ToastContainer";
 import CustomTypeDialogHost from "./components/CustomTypeDialog";
 import PendingSubmissionBanner from "./components/PendingSubmissionBanner";
@@ -1765,7 +1766,8 @@ function SchematicCanvas() {
     // Use window size as viewport approximation
     const zoomX = window.innerWidth / contentW;
     const zoomY = window.innerHeight / contentH;
-    return Math.max(0.05, Math.min(zoomX, zoomY) * 0.9);
+    // 0.45 (era 0.9): los paneles laterales le quitan sitio al lienzo y el esquema no cabía entero.
+    return Math.max(0.05, Math.min(zoomX, zoomY) * 0.45);
   }, [nodes]);
 
   return (
@@ -2185,6 +2187,7 @@ export default function App() {
           <div className="flex-1">
             <SchematicCanvas />
           </div>
+          <CheckPanel />
           <div data-print-hide className="hidden md:flex">
             <ViewOptionsPanel />
             <ShowInfoPanel />

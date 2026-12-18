@@ -1,0 +1,4431 @@
+{
+ "version": 44,
+ "name": "Plató de Tartanga",
+ "nodes": [
+  {
+   "id": "cam1",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 0
+   },
+   "data": {
+    "label": "Cámara 1",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "p17865828116670-0ph",
+      "label": "12G-SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116671-t4s",
+      "label": "12G-SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116672-k3p",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "p17865828116673-ht0",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "p17865828116674-kii",
+      "label": "3.5MM MIC IN",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116675-h7z",
+      "label": "DC POWER",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116676-hle",
+      "label": "10G ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p17865828116677-7it",
+      "label": "XLR AUDIO IN 1",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116678-7j5",
+      "label": "XLR AUDIO IN 2",
+      "signalType": "analog-audio",
+      "direction": "input"
+     }
+    ],
+    "model": "Blackmagic Studio Camera 6K Pro",
+    "templateId": "c7d970ad-8a91-4411-9b17-2002d6e74b74",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "cam2",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 160
+   },
+   "data": {
+    "label": "Cámara 2",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "p17865828116670-0ph",
+      "label": "12G-SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116671-t4s",
+      "label": "12G-SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116672-k3p",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "p17865828116673-ht0",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "p17865828116674-kii",
+      "label": "3.5MM MIC IN",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116675-h7z",
+      "label": "DC POWER",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116676-hle",
+      "label": "10G ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p17865828116677-7it",
+      "label": "XLR AUDIO IN 1",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116678-7j5",
+      "label": "XLR AUDIO IN 2",
+      "signalType": "analog-audio",
+      "direction": "input"
+     }
+    ],
+    "model": "Blackmagic Studio Camera 6K Pro",
+    "templateId": "c7d970ad-8a91-4411-9b17-2002d6e74b74",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "cam3",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 320
+   },
+   "data": {
+    "label": "Cámara 3",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "p17865828116670-0ph",
+      "label": "12G-SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116671-t4s",
+      "label": "12G-SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116672-k3p",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "p17865828116673-ht0",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "p17865828116674-kii",
+      "label": "3.5MM MIC IN",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116675-h7z",
+      "label": "DC POWER",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116676-hle",
+      "label": "10G ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p17865828116677-7it",
+      "label": "XLR AUDIO IN 1",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116678-7j5",
+      "label": "XLR AUDIO IN 2",
+      "signalType": "analog-audio",
+      "direction": "input"
+     }
+    ],
+    "model": "Blackmagic Studio Camera 6K Pro",
+    "templateId": "c7d970ad-8a91-4411-9b17-2002d6e74b74",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "cam4",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 480
+   },
+   "data": {
+    "label": "Cámara 4 (grúa)",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "p17865828116670-0ph",
+      "label": "12G-SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116671-t4s",
+      "label": "12G-SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17865828116672-k3p",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "p17865828116673-ht0",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "p17865828116674-kii",
+      "label": "3.5MM MIC IN",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116675-h7z",
+      "label": "DC POWER",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116676-hle",
+      "label": "10G ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p17865828116677-7it",
+      "label": "XLR AUDIO IN 1",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "p17865828116678-7j5",
+      "label": "XLR AUDIO IN 2",
+      "signalType": "analog-audio",
+      "direction": "input"
+     }
+    ],
+    "model": "Blackmagic Studio Camera 6K Pro",
+    "templateId": "c7d970ad-8a91-4411-9b17-2002d6e74b74",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "rx1",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 640
+   },
+   "data": {
+    "label": "Inalámbrico 1",
+    "deviceType": "wireless-mic-receiver",
+    "ports": [
+     {
+      "id": "rf",
+      "label": "RF",
+      "signalType": "rf",
+      "direction": "input",
+      "connectorType": "wireless"
+     },
+     {
+      "id": "af-out-bal",
+      "label": "AF OUT BAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "af-out-unbal",
+      "label": "AF OUT UNBAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     }
+    ],
+    "model": "Sennheiser EM 100 G4",
+    "templateId": "tartanga-ew-g4rx",
+    "templateVersion": 1,
+    "manufacturer": "Sennheiser",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "rx2",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 800
+   },
+   "data": {
+    "label": "Inalámbrico 2",
+    "deviceType": "wireless-mic-receiver",
+    "ports": [
+     {
+      "id": "rf",
+      "label": "RF",
+      "signalType": "rf",
+      "direction": "input",
+      "connectorType": "wireless"
+     },
+     {
+      "id": "af-out-bal",
+      "label": "AF OUT BAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "af-out-unbal",
+      "label": "AF OUT UNBAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     }
+    ],
+    "model": "Sennheiser EM 100 G4",
+    "templateId": "tartanga-ew-g4rx",
+    "templateVersion": 1,
+    "manufacturer": "Sennheiser",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "rx3",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 960
+   },
+   "data": {
+    "label": "Inalámbrico 3",
+    "deviceType": "wireless-mic-receiver",
+    "ports": [
+     {
+      "id": "rf",
+      "label": "RF",
+      "signalType": "rf",
+      "direction": "input",
+      "connectorType": "wireless"
+     },
+     {
+      "id": "af-out-bal",
+      "label": "AF OUT BAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "af-out-unbal",
+      "label": "AF OUT UNBAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     }
+    ],
+    "model": "Sennheiser EM 100 G4",
+    "templateId": "tartanga-ew-g4rx",
+    "templateVersion": 1,
+    "manufacturer": "Sennheiser",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "rx4",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 1120
+   },
+   "data": {
+    "label": "Inalámbrico 4",
+    "deviceType": "wireless-mic-receiver",
+    "ports": [
+     {
+      "id": "rf",
+      "label": "RF",
+      "signalType": "rf",
+      "direction": "input",
+      "connectorType": "wireless"
+     },
+     {
+      "id": "af-out-bal",
+      "label": "AF OUT BAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "af-out-unbal",
+      "label": "AF OUT UNBAL",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     }
+    ],
+    "model": "Sennheiser EM 100 G4",
+    "templateId": "tartanga-ew-g4rx",
+    "templateVersion": 1,
+    "manufacturer": "Sennheiser",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "patch",
+   "type": "device",
+   "position": {
+    "x": 440,
+    "y": 60
+   },
+   "data": {
+    "label": "Panel plató ↔ control",
+    "deviceType": "patch-panel",
+    "ports": [
+     {
+      "id": "p1",
+      "label": "1",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p2",
+      "label": "2",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p3",
+      "label": "3",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p4",
+      "label": "4",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p5",
+      "label": "5",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p6",
+      "label": "6",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p7",
+      "label": "7",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p8",
+      "label": "8",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p9",
+      "label": "9",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p10",
+      "label": "10",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p11",
+      "label": "11",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p12",
+      "label": "12",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p13",
+      "label": "13",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p14",
+      "label": "14",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p15",
+      "label": "15",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     },
+     {
+      "id": "p16",
+      "label": "16",
+      "signalType": "custom",
+      "inheritsSignal": true,
+      "direction": "passthrough",
+      "connectorType": "bnc",
+      "rearConnectorType": "bnc",
+      "frontConnectorType": "bnc"
+     }
+    ],
+    "model": "BNC Patch Panel 16-Port",
+    "templateId": "tartanga-patch16",
+    "templateVersion": 1,
+    "manufacturer": "Generic",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "vtr",
+   "type": "device",
+   "position": {
+    "x": 440,
+    "y": 260
+   },
+   "data": {
+    "label": "PC VTR",
+    "deviceType": "computer",
+    "ports": [
+     {
+      "id": "sdi-in",
+      "label": "SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "sdi-out",
+      "label": "SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "hdmi",
+      "label": "HDMI",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "model": "PC con tarjeta SDI",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "vmix",
+   "type": "device",
+   "position": {
+    "x": 440,
+    "y": 420
+   },
+   "data": {
+    "label": "PC vMix",
+    "deviceType": "computer",
+    "ports": [
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "usb-1",
+      "label": "USB 1",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "usb-2",
+      "label": "USB 2",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "decklink-sdi-1",
+      "label": "DeckLink SDI 1",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "decklink-sdi-2",
+      "label": "DeckLink SDI 2",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "decklink-sdi-3",
+      "label": "DeckLink SDI 3",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "decklink-sdi-4",
+      "label": "DeckLink SDI 4",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "decklink-sdi-5",
+      "label": "DeckLink SDI 5",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "decklink-sdi-6",
+      "label": "DeckLink SDI 6",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "decklink-sdi-7",
+      "label": "DeckLink SDI 7",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "decklink-sdi-8",
+      "label": "DeckLink SDI 8",
+      "signalType": "sdi",
+      "direction": "bidirectional",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "hdmi-1",
+      "label": "HDMI 1",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "hdmi-2",
+      "label": "HDMI 2",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "model": "PC vMix (DeckLink 8x SDI)",
+    "templateId": "tartanga-pc-vmix",
+    "templateVersion": 1,
+    "manufacturer": "Generic",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "dl16",
+   "type": "device",
+   "position": {
+    "x": 440,
+    "y": 680
+   },
+   "data": {
+    "label": "DL16 (plató)",
+    "deviceType": "stage-box",
+    "ports": [
+     {
+      "id": "in-1",
+      "label": "IN 1",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-2",
+      "label": "IN 2",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-3",
+      "label": "IN 3",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-4",
+      "label": "IN 4",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-5",
+      "label": "IN 5",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-6",
+      "label": "IN 6",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-7",
+      "label": "IN 7",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-8",
+      "label": "IN 8",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-9",
+      "label": "IN 9",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-10",
+      "label": "IN 10",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-11",
+      "label": "IN 11",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-12",
+      "label": "IN 12",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-13",
+      "label": "IN 13",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-14",
+      "label": "IN 14",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-15",
+      "label": "IN 15",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-16",
+      "label": "IN 16",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-1",
+      "label": "OUT 1",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-2",
+      "label": "OUT 2",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-3",
+      "label": "OUT 3",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-4",
+      "label": "OUT 4",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-5",
+      "label": "OUT 5",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-6",
+      "label": "OUT 6",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-7",
+      "label": "OUT 7",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-8",
+      "label": "OUT 8",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "aes50-a",
+      "label": "AES50 A",
+      "signalType": "aes50",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "aes50-b",
+      "label": "AES50 B",
+      "signalType": "aes50",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "model": "Midas DL16",
+    "templateId": "tartanga-dl16",
+    "templateVersion": 1,
+    "manufacturer": "Midas",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "vh",
+   "type": "device",
+   "position": {
+    "x": 880,
+    "y": 0
+   },
+   "data": {
+    "label": "Videohub",
+    "deviceType": "router",
+    "ports": [
+     {
+      "id": "p17966778322310-hoi",
+      "label": "SDI IN 01",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322311-2wl",
+      "label": "SDI IN 02",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322312-ckm",
+      "label": "SDI IN 03",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322313-l38",
+      "label": "SDI IN 04",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322314-642",
+      "label": "SDI IN 05",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322315-rwh",
+      "label": "SDI IN 06",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322316-54i",
+      "label": "SDI IN 07",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322317-ldq",
+      "label": "SDI IN 08",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322318-cu7",
+      "label": "SDI IN 09",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966778322319-s0i",
+      "label": "SDI IN 10",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223110-skt",
+      "label": "SDI IN 11",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223111-2yb",
+      "label": "SDI IN 12",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223112-n1l",
+      "label": "SDI IN 13",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223113-94t",
+      "label": "SDI IN 14",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223114-6wb",
+      "label": "SDI IN 15",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223115-rr0",
+      "label": "SDI IN 16",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223116-wlz",
+      "label": "SDI IN 17",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223117-5wd",
+      "label": "SDI IN 18",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223118-10z",
+      "label": "SDI IN 19",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223119-aje",
+      "label": "SDI IN 20",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223120-5j7",
+      "label": "SDI OUT 01",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223121-iip",
+      "label": "SDI OUT 02",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223122-nia",
+      "label": "SDI OUT 03",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223123-nlc",
+      "label": "SDI OUT 04",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223124-vxq",
+      "label": "SDI OUT 05",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223125-i32",
+      "label": "SDI OUT 06",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223126-dq9",
+      "label": "SDI OUT 07",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223127-tmn",
+      "label": "SDI OUT 08",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223128-qmq",
+      "label": "SDI OUT 09",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223129-sdc",
+      "label": "SDI OUT 10",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223130-00k",
+      "label": "SDI OUT 11",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223131-hdh",
+      "label": "SDI OUT 12",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223132-plf",
+      "label": "SDI OUT 13",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223133-a8u",
+      "label": "SDI OUT 14",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223134-1qp",
+      "label": "SDI OUT 15",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223135-djt",
+      "label": "SDI OUT 16",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223136-b9w",
+      "label": "SDI OUT 17",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223137-cg8",
+      "label": "SDI OUT 18",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223138-pcl",
+      "label": "SDI OUT 19",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223139-t0z",
+      "label": "SDI OUT 20",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "4K",
+       "maxFrameRate": 60,
+       "maxBitDepth": 12,
+       "colorSpaces": [
+        "Rec.601",
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667783223140-da3",
+      "label": "REF IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p179667783223141-r1k",
+      "label": "REF LOOP OUT",
+      "signalType": "genlock",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p179667783223142-rwo",
+      "label": "ETHERNET CONTROL",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p179667783223143-r3g",
+      "label": "USB-C CONFIG",
+      "signalType": "usb",
+      "direction": "bidirectional",
+      "connectorType": "usb-c"
+     },
+     {
+      "id": "p179667783223144-eqq",
+      "label": "AC IN 100-240V",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     }
+    ],
+    "model": "Blackmagic Videohub 20x20 12G",
+    "templateId": "69dd8994-f213-4e92-93bd-4eb6dcc4c24c",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "ult1",
+   "type": "device",
+   "position": {
+    "x": 1320,
+    "y": 60
+   },
+   "data": {
+    "label": "Ultimatte 1",
+    "deviceType": "chromakey",
+    "ports": [
+     {
+      "id": "camera-fg",
+      "label": "CAMERA FG",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "background",
+      "label": "BACKGROUND",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "g-matte",
+      "label": "G MATTE",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "h-matte",
+      "label": "H MATTE",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "mon-in",
+      "label": "MON IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ref-in",
+      "label": "REF IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-out",
+      "label": "PGM OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-fill",
+      "label": "PGM FILL",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-matte",
+      "label": "PGM MATTE",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "camera-fg-loop",
+      "label": "CAMERA FG LOOP",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "mon-out",
+      "label": "MON OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ref-out",
+      "label": "REF OUT",
+      "signalType": "genlock",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "model": "Blackmagic Ultimatte 12 HD",
+    "templateId": "tartanga-bmd-ulti12",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "ult2",
+   "type": "device",
+   "position": {
+    "x": 1320,
+    "y": 240
+   },
+   "data": {
+    "label": "Ultimatte 2",
+    "deviceType": "chromakey",
+    "ports": [
+     {
+      "id": "camera-fg",
+      "label": "CAMERA FG",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "background",
+      "label": "BACKGROUND",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "g-matte",
+      "label": "G MATTE",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "h-matte",
+      "label": "H MATTE",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "mon-in",
+      "label": "MON IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ref-in",
+      "label": "REF IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-out",
+      "label": "PGM OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-fill",
+      "label": "PGM FILL",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-matte",
+      "label": "PGM MATTE",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "camera-fg-loop",
+      "label": "CAMERA FG LOOP",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "mon-out",
+      "label": "MON OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ref-out",
+      "label": "REF OUT",
+      "signalType": "genlock",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "model": "Blackmagic Ultimatte 12 HD",
+    "templateId": "tartanga-bmd-ulti12",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "ult3",
+   "type": "device",
+   "position": {
+    "x": 1320,
+    "y": 420
+   },
+   "data": {
+    "label": "Ultimatte 3",
+    "deviceType": "chromakey",
+    "ports": [
+     {
+      "id": "camera-fg",
+      "label": "CAMERA FG",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "background",
+      "label": "BACKGROUND",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "g-matte",
+      "label": "G MATTE",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "h-matte",
+      "label": "H MATTE",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "mon-in",
+      "label": "MON IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ref-in",
+      "label": "REF IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-out",
+      "label": "PGM OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-fill",
+      "label": "PGM FILL",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-matte",
+      "label": "PGM MATTE",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "camera-fg-loop",
+      "label": "CAMERA FG LOOP",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "mon-out",
+      "label": "MON OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ref-out",
+      "label": "REF OUT",
+      "signalType": "genlock",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "model": "Blackmagic Ultimatte 12 HD",
+    "templateId": "tartanga-bmd-ulti12",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "atem",
+   "type": "device",
+   "position": {
+    "x": 1760,
+    "y": 0
+   },
+   "data": {
+    "label": "ATEM Constellation",
+    "deviceType": "switcher",
+    "ports": [
+     {
+      "id": "p17966770814510-ter",
+      "label": "SDI IN 01",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814511-8gi",
+      "label": "SDI IN 02",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814512-fs9",
+      "label": "SDI IN 03",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814513-bu2",
+      "label": "SDI IN 04",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814514-bvf",
+      "label": "SDI IN 05",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814515-s9c",
+      "label": "SDI IN 06",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814516-40q",
+      "label": "SDI IN 07",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814517-bqk",
+      "label": "SDI IN 08",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814518-nkw",
+      "label": "SDI IN 09",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p17966770814519-3lu",
+      "label": "SDI IN 10",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145110-zzk",
+      "label": "SDI IN 11",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145111-q6e",
+      "label": "SDI IN 12",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145112-xgr",
+      "label": "SDI IN 13",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145113-918",
+      "label": "SDI IN 14",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145114-6z0",
+      "label": "SDI IN 15",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145115-mm1",
+      "label": "SDI IN 16",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145116-iz0",
+      "label": "SDI IN 17",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145117-1cj",
+      "label": "SDI IN 18",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145118-0lw",
+      "label": "SDI IN 19",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145119-dzx",
+      "label": "SDI IN 20",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145120-n6z",
+      "label": "SDI OUT 01",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145121-ylb",
+      "label": "SDI OUT 02",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145122-uo2",
+      "label": "SDI OUT 03",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145123-87b",
+      "label": "SDI OUT 04",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145124-iq1",
+      "label": "SDI OUT 05",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145125-vxn",
+      "label": "SDI OUT 06",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145126-utb",
+      "label": "SDI OUT 07",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145127-mc1",
+      "label": "SDI OUT 08",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145128-hvu",
+      "label": "SDI OUT 09",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145129-5oc",
+      "label": "SDI OUT 10",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145130-cu6",
+      "label": "SDI OUT 11",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145131-7qw",
+      "label": "SDI OUT 12",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145132-evp",
+      "label": "MULTIVIEW 1",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145133-il1",
+      "label": "MULTIVIEW 2",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc",
+      "capabilities": {
+       "maxResolution": "1080p",
+       "maxFrameRate": 60,
+       "maxBitDepth": 10,
+       "colorSpaces": [
+        "Rec.709",
+        "Rec.2020"
+       ]
+      }
+     },
+     {
+      "id": "p179667708145134-v0y",
+      "label": "AUDIO IN 1",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "p179667708145135-0a2",
+      "label": "AUDIO IN 2",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "p179667708145136-9bq",
+      "label": "REF IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p179667708145137-35k",
+      "label": "ETHERNET CONTROL",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p179667708145138-sp7",
+      "label": "TALKBACK",
+      "signalType": "analog-audio",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p179667708145139-914",
+      "label": "TALKBACK HEADSET",
+      "signalType": "analog-audio",
+      "direction": "bidirectional",
+      "connectorType": "xlr-5"
+     },
+     {
+      "id": "p179667708145140-qxx",
+      "label": "USB-C WEBCAM / CONTROL",
+      "signalType": "usb",
+      "direction": "bidirectional",
+      "connectorType": "usb-c"
+     },
+     {
+      "id": "p179667708145141-oma",
+      "label": "AC IN 100-240V",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     }
+    ],
+    "model": "Blackmagic Design ATEM 2 M/E Constellation HD",
+    "templateId": "475f0bca-20c5-4ac5-ad1d-c27e5168ac8a",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "hdk",
+   "type": "device",
+   "position": {
+    "x": 1760,
+    "y": 420
+   },
+   "data": {
+    "label": "HyperDeck",
+    "deviceType": "recorder",
+    "ports": [
+     {
+      "id": "p17866260750960-a8e",
+      "label": "6G-SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750961-snl",
+      "label": "SDI OUT A",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-out-b",
+      "label": "SDI OUT B",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750962-rwi",
+      "label": "REFERENCE IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750963-yx7",
+      "label": "REFERENCE OUT",
+      "signalType": "genlock",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750964-4o6",
+      "label": "TIMECODE IN",
+      "signalType": "timecode",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750965-jrv",
+      "label": "TIMECODE OUT",
+      "signalType": "timecode",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750966-031",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p17866260750967-ykn",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "p17866260750968-4w7",
+      "label": "AC POWER",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p17866260750969-pr2",
+      "label": "12V DC",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p178662607509610-dnr",
+      "label": "SDI LOOP OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p178662607509611-trq",
+      "label": "SDI MONITOR OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p178662607509612-40v",
+      "label": "HDMI IN",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "p178662607509613-vpt",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "model": "Blackmagic HyperDeck Studio HD Pro",
+    "templateId": "fc06e55f-aa7d-4280-8783-bd9dcc5576cc",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "mon1",
+   "type": "device",
+   "position": {
+    "x": 2200,
+    "y": 60
+   },
+   "data": {
+    "label": "Monitor 1 (MV)",
+    "deviceType": "monitor",
+    "ports": [
+     {
+      "id": "sdi-in",
+      "label": "SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "hdmi-in",
+      "label": "HDMI IN",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "sdi-loop-out",
+      "label": "SDI LOOP OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     }
+    ],
+    "model": "Monitor SDI",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "mon2",
+   "type": "device",
+   "position": {
+    "x": 2200,
+    "y": 220
+   },
+   "data": {
+    "label": "Monitor 2 (MV)",
+    "deviceType": "monitor",
+    "ports": [
+     {
+      "id": "sdi-in",
+      "label": "SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "hdmi-in",
+      "label": "HDMI IN",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "sdi-loop-out",
+      "label": "SDI LOOP OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     }
+    ],
+    "model": "Monitor SDI",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "deemb",
+   "type": "device",
+   "position": {
+    "x": 2200,
+    "y": 380
+   },
+   "data": {
+    "label": "Desembebedor",
+    "deviceType": "converter",
+    "ports": [
+     {
+      "id": "sdi-in",
+      "label": "SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-out",
+      "label": "SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "audio-l",
+      "label": "AUDIO L",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "audio-r",
+      "label": "AUDIO R",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     }
+    ],
+    "model": "SDI Audio De-Embedder (XLR)",
+    "templateId": "tartanga-deembed",
+    "templateVersion": 1,
+    "manufacturer": "Generic",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "net",
+   "type": "device",
+   "position": {
+    "x": 2200,
+    "y": 540
+   },
+   "data": {
+    "label": "Switch de red",
+    "deviceType": "network-switch",
+    "ports": [
+     {
+      "id": "1",
+      "label": "1",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "3",
+      "label": "3",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "4",
+      "label": "4",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "6",
+      "label": "6",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "8",
+      "label": "8",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "9",
+      "label": "9",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "10",
+      "label": "10",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "11",
+      "label": "11",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "12",
+      "label": "12",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "13",
+      "label": "13",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "14",
+      "label": "14",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "15",
+      "label": "15",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "16",
+      "label": "16",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "17",
+      "label": "17",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "18",
+      "label": "18",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "19",
+      "label": "19",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "20",
+      "label": "20",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "21",
+      "label": "21",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "22",
+      "label": "22",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "23",
+      "label": "23",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "24",
+      "label": "24",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "model": "TP-Link TL-SG1024D",
+    "templateId": "tartanga-tl1024",
+    "templateVersion": 1,
+    "manufacturer": "TP-Link",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "m32",
+   "type": "device",
+   "position": {
+    "x": 2640,
+    "y": 0
+   },
+   "data": {
+    "label": "Midas M32R",
+    "deviceType": "audio-mixer",
+    "ports": [
+     {
+      "id": "in-1",
+      "label": "IN 1",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-2",
+      "label": "IN 2",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-3",
+      "label": "IN 3",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-4",
+      "label": "IN 4",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-5",
+      "label": "IN 5",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-6",
+      "label": "IN 6",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-7",
+      "label": "IN 7",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-8",
+      "label": "IN 8",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-9",
+      "label": "IN 9",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-10",
+      "label": "IN 10",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-11",
+      "label": "IN 11",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-12",
+      "label": "IN 12",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-13",
+      "label": "IN 13",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-14",
+      "label": "IN 14",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-15",
+      "label": "IN 15",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "in-16",
+      "label": "IN 16",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "aux-in-1",
+      "label": "AUX IN 1",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-in-2",
+      "label": "AUX IN 2",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-in-3",
+      "label": "AUX IN 3",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-in-4",
+      "label": "AUX IN 4",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-in-5",
+      "label": "AUX IN 5",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-in-6",
+      "label": "AUX IN 6",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "out-1",
+      "label": "OUT 1",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-2",
+      "label": "OUT 2",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-3",
+      "label": "OUT 3",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-4",
+      "label": "OUT 4",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-5",
+      "label": "OUT 5",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-6",
+      "label": "OUT 6",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-7",
+      "label": "OUT 7",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "out-8",
+      "label": "OUT 8",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "monitor-l",
+      "label": "MONITOR L",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "monitor-r",
+      "label": "MONITOR R",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-out-1",
+      "label": "AUX OUT 1",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-out-2",
+      "label": "AUX OUT 2",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-out-3",
+      "label": "AUX OUT 3",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-out-4",
+      "label": "AUX OUT 4",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-out-5",
+      "label": "AUX OUT 5",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aux-out-6",
+      "label": "AUX OUT 6",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-quarter"
+     },
+     {
+      "id": "aes50-a",
+      "label": "AES50 A",
+      "signalType": "aes50",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "aes50-b",
+      "label": "AES50 B",
+      "signalType": "aes50",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "usb",
+      "label": "USB",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     }
+    ],
+    "model": "Midas M32R",
+    "templateId": "tartanga-m32r",
+    "templateVersion": 1,
+    "manufacturer": "Midas",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "panel",
+   "type": "device",
+   "position": {
+    "x": 2640,
+    "y": 200
+   },
+   "data": {
+    "label": "Panel ATEM",
+    "deviceType": "control-processor",
+    "ports": [
+     {
+      "id": "tpl-0",
+      "label": "Ethernet 1",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "tpl-1",
+      "label": "Ethernet 2",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "tpl-2",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional",
+      "connectorType": "usb-c"
+     },
+     {
+      "id": "tpl-3",
+      "label": "AC Power",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     },
+     {
+      "id": "tpl-4",
+      "label": "DC Power",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "xlr-4"
+     }
+    ],
+    "model": "BMD ATEM 1 M/E Advanced Panel 10",
+    "templateId": "33bb321f-733c-44e7-a7cb-a966e49c5b1b",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "ccu",
+   "type": "device",
+   "position": {
+    "x": 2640,
+    "y": 360
+   },
+   "data": {
+    "label": "CCU cámaras",
+    "deviceType": "control-processor",
+    "ports": [
+     {
+      "id": "tpl-0",
+      "label": "Ethernet 1",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "tpl-1",
+      "label": "Ethernet 2",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "tpl-2",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional",
+      "connectorType": "usb-c"
+     },
+     {
+      "id": "tpl-3",
+      "label": "AC Power",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     }
+    ],
+    "model": "BMD ATEM Camera Control Panel",
+    "templateId": "240ab93c-f16c-476a-99b9-aee28d41d6f8",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "edge-1",
+   "source": "cam1",
+   "sourceHandle": "p17865828116671-t4s",
+   "target": "patch",
+   "targetHandle": "p1-rear",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-2",
+   "source": "cam2",
+   "sourceHandle": "p17865828116671-t4s",
+   "target": "patch",
+   "targetHandle": "p2-rear",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-3",
+   "source": "cam3",
+   "sourceHandle": "p17865828116671-t4s",
+   "target": "patch",
+   "targetHandle": "p3-rear",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-4",
+   "source": "cam4",
+   "sourceHandle": "p17865828116671-t4s",
+   "target": "patch",
+   "targetHandle": "p4-rear",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-5",
+   "source": "patch",
+   "sourceHandle": "p1-front",
+   "target": "vh",
+   "targetHandle": "p17966778322310-hoi",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-6",
+   "source": "patch",
+   "sourceHandle": "p2-front",
+   "target": "vh",
+   "targetHandle": "p17966778322311-2wl",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-7",
+   "source": "patch",
+   "sourceHandle": "p3-front",
+   "target": "vh",
+   "targetHandle": "p17966778322312-ckm",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-8",
+   "source": "patch",
+   "sourceHandle": "p4-front",
+   "target": "vh",
+   "targetHandle": "p17966778322319-s0i",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-9",
+   "source": "vh",
+   "sourceHandle": "p179667783223120-5j7",
+   "target": "atem",
+   "targetHandle": "p17966770814510-ter",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-10",
+   "source": "vh",
+   "sourceHandle": "p179667783223121-iip",
+   "target": "atem",
+   "targetHandle": "p17966770814511-8gi",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-11",
+   "source": "vh",
+   "sourceHandle": "p179667783223122-nia",
+   "target": "atem",
+   "targetHandle": "p17966770814512-fs9",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-12",
+   "source": "vh",
+   "sourceHandle": "p179667783223123-nlc",
+   "target": "atem",
+   "targetHandle": "p17966770814513-bu2",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-13",
+   "source": "vh",
+   "sourceHandle": "p179667783223124-vxq",
+   "target": "atem",
+   "targetHandle": "p17966770814514-bvf",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-14",
+   "source": "vh",
+   "sourceHandle": "p179667783223125-i32",
+   "target": "atem",
+   "targetHandle": "p17966770814515-s9c",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-15",
+   "source": "vh",
+   "sourceHandle": "p179667783223126-dq9",
+   "target": "atem",
+   "targetHandle": "p17966770814516-40q",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-16",
+   "source": "vh",
+   "sourceHandle": "p179667783223127-tmn",
+   "target": "atem",
+   "targetHandle": "p17966770814517-bqk",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-17",
+   "source": "vh",
+   "sourceHandle": "p179667783223128-qmq",
+   "target": "atem",
+   "targetHandle": "p179667708145114-6z0",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-18",
+   "source": "vh",
+   "sourceHandle": "p179667783223129-sdc",
+   "target": "vmix",
+   "targetHandle": "decklink-sdi-5-in",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-19",
+   "source": "vh",
+   "sourceHandle": "p179667783223137-cg8",
+   "target": "hdk",
+   "targetHandle": "p17866260750960-a8e",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-20",
+   "source": "vh",
+   "sourceHandle": "p179667783223138-pcl",
+   "target": "mon1",
+   "targetHandle": "sdi-in",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-21",
+   "source": "vh",
+   "sourceHandle": "p179667783223139-t0z",
+   "target": "mon2",
+   "targetHandle": "sdi-in",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-22",
+   "source": "vh",
+   "sourceHandle": "p179667783223134-1qp",
+   "target": "ult1",
+   "targetHandle": "camera-fg",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-23",
+   "source": "ult1",
+   "sourceHandle": "pgm-out",
+   "target": "vh",
+   "targetHandle": "p179667783223114-6wb",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-24",
+   "source": "atem",
+   "sourceHandle": "p179667708145122-uo2",
+   "target": "ult1",
+   "targetHandle": "background",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-25",
+   "source": "ult1",
+   "sourceHandle": "ethernet-out",
+   "target": "net",
+   "targetHandle": "1-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-26",
+   "source": "vh",
+   "sourceHandle": "p179667783223135-djt",
+   "target": "ult2",
+   "targetHandle": "camera-fg",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-27",
+   "source": "ult2",
+   "sourceHandle": "pgm-out",
+   "target": "vh",
+   "targetHandle": "p179667783223115-rr0",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-28",
+   "source": "atem",
+   "sourceHandle": "p179667708145123-87b",
+   "target": "ult2",
+   "targetHandle": "background",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-29",
+   "source": "ult2",
+   "sourceHandle": "ethernet-out",
+   "target": "net",
+   "targetHandle": "2-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-30",
+   "source": "vh",
+   "sourceHandle": "p179667783223136-b9w",
+   "target": "ult3",
+   "targetHandle": "camera-fg",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-31",
+   "source": "ult3",
+   "sourceHandle": "pgm-out",
+   "target": "vh",
+   "targetHandle": "p179667783223116-wlz",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-32",
+   "source": "atem",
+   "sourceHandle": "p179667708145124-iq1",
+   "target": "ult3",
+   "targetHandle": "background",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-33",
+   "source": "ult3",
+   "sourceHandle": "ethernet-out",
+   "target": "net",
+   "targetHandle": "3-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-34",
+   "source": "vtr",
+   "sourceHandle": "sdi-out",
+   "target": "vh",
+   "targetHandle": "p17966778322314-642",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-35",
+   "source": "vmix",
+   "sourceHandle": "decklink-sdi-4-out",
+   "target": "vh",
+   "targetHandle": "p17966778322315-rwh",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-36",
+   "source": "atem",
+   "sourceHandle": "p179667708145121-ylb",
+   "target": "vh",
+   "targetHandle": "p17966778322317-ldq",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-37",
+   "source": "atem",
+   "sourceHandle": "p179667708145120-n6z",
+   "target": "vh",
+   "targetHandle": "p17966778322318-cu7",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-38",
+   "source": "atem",
+   "sourceHandle": "p179667708145132-evp",
+   "target": "vh",
+   "targetHandle": "p179667783223118-10z",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-39",
+   "source": "atem",
+   "sourceHandle": "p179667708145133-il1",
+   "target": "vh",
+   "targetHandle": "p179667783223119-aje",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-40",
+   "source": "vmix",
+   "sourceHandle": "decklink-sdi-3-out",
+   "target": "atem",
+   "targetHandle": "p17966770814518-nkw",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-41",
+   "source": "vmix",
+   "sourceHandle": "decklink-sdi-1-out",
+   "target": "atem",
+   "targetHandle": "p17966770814519-3lu",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-42",
+   "source": "vmix",
+   "sourceHandle": "decklink-sdi-2-out",
+   "target": "atem",
+   "targetHandle": "p179667708145111-q6e",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-43",
+   "source": "vmix",
+   "sourceHandle": "decklink-sdi-6-out",
+   "target": "atem",
+   "targetHandle": "p179667708145118-0lw",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-44",
+   "source": "vmix",
+   "sourceHandle": "decklink-sdi-7-out",
+   "target": "atem",
+   "targetHandle": "p179667708145119-dzx",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-45",
+   "source": "atem",
+   "sourceHandle": "p179667708145129-5oc",
+   "target": "atem",
+   "targetHandle": "p179667708145110-zzk",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-46",
+   "source": "hdk",
+   "sourceHandle": "p17866260750961-snl",
+   "target": "atem",
+   "targetHandle": "p179667708145112-xgr",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-47",
+   "source": "hdk",
+   "sourceHandle": "sdi-out-b",
+   "target": "atem",
+   "targetHandle": "p179667708145113-918",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-48",
+   "source": "atem",
+   "sourceHandle": "p179667708145130-cu6",
+   "target": "deemb",
+   "targetHandle": "sdi-in",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-49",
+   "source": "deemb",
+   "sourceHandle": "audio-l",
+   "target": "m32",
+   "targetHandle": "in-9",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-50",
+   "source": "deemb",
+   "sourceHandle": "audio-r",
+   "target": "m32",
+   "targetHandle": "in-10",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-51",
+   "source": "rx1",
+   "sourceHandle": "af-out-bal",
+   "target": "dl16",
+   "targetHandle": "in-1",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-52",
+   "source": "rx2",
+   "sourceHandle": "af-out-bal",
+   "target": "dl16",
+   "targetHandle": "in-2",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-53",
+   "source": "rx3",
+   "sourceHandle": "af-out-bal",
+   "target": "dl16",
+   "targetHandle": "in-3",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-54",
+   "source": "rx4",
+   "sourceHandle": "af-out-bal",
+   "target": "dl16",
+   "targetHandle": "in-4",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-55",
+   "source": "dl16",
+   "sourceHandle": "aes50-a-out",
+   "target": "m32",
+   "targetHandle": "aes50-a-in",
+   "data": {
+    "signalType": "aes50"
+   },
+   "style": {
+    "stroke": "var(--color-aes50)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-56",
+   "source": "hdk",
+   "sourceHandle": "p17866260750966-031-out",
+   "target": "net",
+   "targetHandle": "4-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-57",
+   "source": "vh",
+   "sourceHandle": "p179667783223142-rwo-out",
+   "target": "net",
+   "targetHandle": "5-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-58",
+   "source": "atem",
+   "sourceHandle": "p179667708145137-35k-out",
+   "target": "net",
+   "targetHandle": "6-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-59",
+   "source": "panel",
+   "sourceHandle": "tpl-0-out",
+   "target": "net",
+   "targetHandle": "13-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-60",
+   "source": "ccu",
+   "sourceHandle": "tpl-0-out",
+   "target": "net",
+   "targetHandle": "14-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-61",
+   "source": "vmix",
+   "sourceHandle": "ethernet-out",
+   "target": "net",
+   "targetHandle": "15-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-62",
+   "source": "m32",
+   "sourceHandle": "ethernet-out",
+   "target": "net",
+   "targetHandle": "16-in",
+   "data": {
+    "signalType": "ethernet"
+   },
+   "style": {
+    "stroke": "var(--color-ethernet)",
+    "strokeWidth": 2
+   }
+  }
+ ],
+ "distanceSettings": {
+  "unit": "m",
+  "slackPercent": 15,
+  "slackFixed": 0
+ }
+}

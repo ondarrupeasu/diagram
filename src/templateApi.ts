@@ -1,5 +1,6 @@
 import type { DeviceTemplate } from "./types";
-import fallbackData from "./deviceLibrary.fallback.json";
+import upstreamData from "./deviceLibrary.fallback.json";
+import ownDevices from "./diagrams/tartangaDevices.json";
 import communityTypesFallback from "./communityTypes.fallback.json";
 import {
   loadCachedCommunityTypes,
@@ -10,6 +11,8 @@ import {
 import { registerTypes } from "./typeRegistry";
 import { withRepairedSlots } from "./slotDefinitions";
 import { isCustomTypeKind, typeDefsFromRecords, type CustomTypeRecord } from "./customTypes/model";
+
+const fallbackData = [...upstreamData, ...ownDevices];
 
 const API_URL =
   import.meta.env?.VITE_TEMPLATE_API_URL ?? "https://api.easyschematic.live";

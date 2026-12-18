@@ -1,0 +1,612 @@
+{
+ "version": 44,
+ "name": "Ejemplo con fallos",
+ "nodes": [
+  {
+   "id": "a",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 0
+   },
+   "data": {
+    "label": "Cámara A",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "mic",
+      "label": "MIC",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-eighth"
+     },
+     {
+      "id": "hdmi-out",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "usb",
+      "label": "USB",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     }
+    ],
+    "model": "Cámara mirrorless (HDMI)",
+    "fitWidth": true
+   }
+  },
+  {
+   "id": "b",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 160
+   },
+   "data": {
+    "label": "Cámara B",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "xlr-1",
+      "label": "XLR 1",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "xlr-2",
+      "label": "XLR 2",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "sdi-out",
+      "label": "SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "hdmi-out",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "model": "Cámara ENG (SDI + HDMI)",
+    "fitWidth": true
+   }
+  },
+  {
+   "id": "c",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 320
+   },
+   "data": {
+    "label": "Cámara C",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "xlr-1",
+      "label": "XLR 1",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "xlr-2",
+      "label": "XLR 2",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "xlr-3"
+     },
+     {
+      "id": "sdi-out",
+      "label": "SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "hdmi-out",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "model": "Cámara ENG (SDI + HDMI)",
+    "fitWidth": true
+   }
+  },
+  {
+   "id": "mi",
+   "type": "device",
+   "position": {
+    "x": 0,
+    "y": 480
+   },
+   "data": {
+    "label": "Micro",
+    "deviceType": "wired-mic",
+    "ports": [
+     {
+      "id": "xlr",
+      "label": "XLR",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "xlr-3"
+     }
+    ],
+    "model": "Micrófono XLR",
+    "fitWidth": true
+   }
+  },
+  {
+   "id": "m",
+   "type": "device",
+   "position": {
+    "x": 460,
+    "y": 0
+   },
+   "data": {
+    "label": "Mezclador",
+    "deviceType": "switcher",
+    "ports": [
+     {
+      "id": "sdi-in-1",
+      "label": "SDI IN 1",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-in-2",
+      "label": "SDI IN 2",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-in-3",
+      "label": "SDI IN 3",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-in-4",
+      "label": "SDI IN 4",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-in-5",
+      "label": "SDI IN 5",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-in-6",
+      "label": "SDI IN 6",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-in-7",
+      "label": "SDI IN 7",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-in-8",
+      "label": "SDI IN 8",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ref-in",
+      "label": "REF IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-1",
+      "label": "PGM 1",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "pgm-2",
+      "label": "PGM 2",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "aux",
+      "label": "AUX",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "multiview",
+      "label": "MULTIVIEW",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "model": "Mezclador SDI de 8 entradas",
+    "fitWidth": true
+   }
+  },
+  {
+   "id": "p",
+   "type": "device",
+   "position": {
+    "x": 460,
+    "y": 300
+   },
+   "data": {
+    "label": "Portátil",
+    "deviceType": "computer",
+    "ports": [
+     {
+      "id": "usb-1",
+      "label": "USB 1",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "usb-2",
+      "label": "USB 2",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "ethernet",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "hdmi",
+      "label": "HDMI",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "audio",
+      "label": "AUDIO",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-eighth"
+     }
+    ],
+    "model": "Portátil",
+    "fitWidth": true
+   }
+  },
+  {
+   "id": "t",
+   "type": "device",
+   "position": {
+    "x": 920,
+    "y": 0
+   },
+   "data": {
+    "label": "Televisor",
+    "deviceType": "tv",
+    "ports": [
+     {
+      "id": "hdmi-1",
+      "label": "HDMI 1",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "hdmi-2",
+      "label": "HDMI 2",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "hdmi-3",
+      "label": "HDMI 3",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "lan",
+      "label": "LAN",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "model": "Televisor",
+    "fitWidth": true
+   }
+  },
+  {
+   "id": "d",
+   "type": "device",
+   "position": {
+    "x": 920,
+    "y": 200
+   },
+   "data": {
+    "label": "Grabador",
+    "deviceType": "recorder",
+    "ports": [
+     {
+      "id": "p17866260750960-a8e",
+      "label": "6G-SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750961-snl",
+      "label": "SDI OUT A",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "sdi-out-b",
+      "label": "SDI OUT B",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750962-rwi",
+      "label": "REFERENCE IN",
+      "signalType": "genlock",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750963-yx7",
+      "label": "REFERENCE OUT",
+      "signalType": "genlock",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750964-4o6",
+      "label": "TIMECODE IN",
+      "signalType": "timecode",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750965-jrv",
+      "label": "TIMECODE OUT",
+      "signalType": "timecode",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p17866260750966-031",
+      "label": "ETHERNET",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     },
+     {
+      "id": "p17866260750967-ykn",
+      "label": "USB-C",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "p17866260750968-4w7",
+      "label": "AC POWER",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p17866260750969-pr2",
+      "label": "12V DC",
+      "signalType": "power",
+      "direction": "input"
+     },
+     {
+      "id": "p178662607509610-dnr",
+      "label": "SDI LOOP OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p178662607509611-trq",
+      "label": "SDI MONITOR OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "p178662607509612-40v",
+      "label": "HDMI IN",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "p178662607509613-vpt",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "model": "Blackmagic HyperDeck Studio HD Pro",
+    "templateId": "fc06e55f-aa7d-4280-8783-bd9dcc5576cc",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design",
+    "fitWidth": true
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "edge-1",
+   "source": "a",
+   "sourceHandle": "hdmi-out",
+   "target": "m",
+   "targetHandle": "sdi-in-1",
+   "data": {
+    "signalType": "hdmi",
+    "cableLength": "5 m",
+    "connectorMismatch": true,
+    "allowIncompatible": true
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-2",
+   "source": "b",
+   "sourceHandle": "sdi-out",
+   "target": "m",
+   "targetHandle": "sdi-in-2",
+   "data": {
+    "signalType": "sdi",
+    "cableLength": "140 m"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-3",
+   "source": "c",
+   "sourceHandle": "sdi-out",
+   "target": "m",
+   "targetHandle": "sdi-in-3",
+   "data": {
+    "signalType": "sdi",
+    "cableLength": "20 m"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-4",
+   "source": "m",
+   "sourceHandle": "pgm-1",
+   "target": "d",
+   "targetHandle": "p17866260750960-a8e",
+   "data": {
+    "signalType": "sdi",
+    "cableLength": "3 m"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-5",
+   "source": "m",
+   "sourceHandle": "pgm-2",
+   "target": "d",
+   "targetHandle": "p17866260750960-a8e",
+   "data": {
+    "signalType": "sdi",
+    "cableLength": "3 m"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-6",
+   "source": "m",
+   "sourceHandle": "multiview",
+   "target": "t",
+   "targetHandle": "hdmi-1",
+   "data": {
+    "signalType": "sdi",
+    "cableLength": "4 m",
+    "connectorMismatch": true,
+    "allowIncompatible": true
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-7",
+   "source": "d",
+   "sourceHandle": "p178662607509613-vpt",
+   "target": "p",
+   "targetHandle": "hdmi",
+   "data": {
+    "signalType": "hdmi",
+    "cableLength": "2 m"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-8",
+   "source": "b",
+   "sourceHandle": "hdmi-out",
+   "target": "t",
+   "targetHandle": "hdmi-2",
+   "data": {
+    "signalType": "hdmi",
+    "cableLength": "30 m"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  }
+ ],
+ "distanceSettings": {
+  "unit": "m",
+  "slackPercent": 15,
+  "slackFixed": 0
+ }
+}

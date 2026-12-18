@@ -1,0 +1,17 @@
+/* «Ver señal» (añadido propio). Todo en CSS: no recalcula nada en cada fotograma. */
+.signal-flow { pointer-events: none; }
+.signal-flow path { fill: none; stroke: currentColor; }
+.signal-flow .signal-flow-dots {
+  stroke-width: 6; stroke-linecap: round; stroke-dasharray: 0.1 23.9;
+  animation: signal-flow 0.8s linear infinite;
+}
+.signal-flow-back .signal-flow-dots, .signal-flow .signal-flow-return { animation-direction: reverse; }
+/* En los cables de ida y vuelta, los puntos de cada sentido se distinguen por el tamaño. */
+.signal-flow .signal-flow-return { stroke-width: 3.5; }
+.signal-flow .signal-flow-arrow { fill: currentColor; stroke: none; offset-distance: 50%; offset-rotate: auto; }
+/* Con fallo: el cable se ve cortado y lleva un aspa. No basta el rojo, que ya es el color del HDMI. */
+.signal-flow .signal-flow-stop { stroke: var(--color-bg); stroke-width: 5; stroke-dasharray: 7 9; }
+.signal-flow .signal-flow-fault { fill: #e5484d; stroke: #fff; stroke-width: 1.5; offset-distance: 50%; offset-rotate: 0deg; }
+.signal-flow .signal-flow-cross { stroke: #fff; stroke-width: 3; stroke-linecap: round; offset-distance: 50%; offset-rotate: 0deg; }
+@keyframes signal-flow { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .signal-flow .signal-flow-dots { animation: none; } }
