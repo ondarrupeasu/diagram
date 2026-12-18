@@ -24,6 +24,7 @@ import { getBundledTemplates, getTemplateById, getCardsByFamily, fetchTemplates,
 import { getTemplateDrift } from "../templateSync";
 import { templateIdentityPatch } from "../inventoryKey";
 import LoginDialog from "./LoginDialog";
+import { ACCOUNT } from "../diagrams/site";
 import CardCreatorDialog from "./CardCreatorDialog";
 import TemplateSyncDialog from "./TemplateSyncDialog";
 import ConfirmDialog from "./ConfirmDialog";
@@ -973,7 +974,7 @@ export default function DeviceEditor() {
     hasPreset,
     dirtyVsPreset,
     dirtyVsTemplate,
-  });
+  }).filter((a) => ACCOUNT || a !== "submit-community");
   const inputs = ports.filter((p) => p.direction === "input");
   const outputs = ports.filter((p) => p.direction === "output");
   const bidir = ports.filter((p) => p.direction === "bidirectional");
@@ -1599,7 +1600,7 @@ export default function DeviceEditor() {
             </summary>
             <div className="pt-1 pl-2">
               <p className="text-[10px] text-[var(--color-text-muted)] mb-1">
-                Comma-separated keywords used to find this device in the library. Edit here and "Submit to Community" to contribute improvements back.
+                Comma-separated keywords used to find this device in the library.
               </p>
               <input
                 type="text"

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { DEVICE_TEMPLATES } from "../deviceLibrary";
+import { NAME, SITE_URL, SOURCE_URL } from "../diagrams/site";
 import { forceFullReset } from "../sw-register";
 
 declare const __APP_VERSION__: string;
@@ -9,7 +10,7 @@ type Env = "prod" | "beta" | "dev";
 
 function detectEnv(): Env {
   const host = typeof window !== "undefined" ? window.location.hostname : "";
-  if (host === "easyschematic.live" || host === "www.easyschematic.live") return "prod";
+  if (host === new URL(SITE_URL).hostname) return "prod";
   if (host.startsWith("beta.")) return "beta";
   return "dev";
 }
@@ -25,7 +26,7 @@ export default function AboutDialog({ onClose }: { onClose: () => void }) {
 
   const copyDebugInfo = async () => {
     const info = [
-      `EasySchematic v${version} (${shortHash}) \u00b7 ${env}`,
+      `${NAME} v${version} (${shortHash}) \u00b7 ${env}`,
       `UA: ${navigator.userAgent}`,
       `Viewport: ${window.innerWidth}\u00d7${window.innerHeight}`,
       `Date: ${new Date().toISOString().split("T")[0]}`,
@@ -58,7 +59,7 @@ export default function AboutDialog({ onClose }: { onClose: () => void }) {
         {/* Header */}
         <div className="flex items-center justify-between px-5 py-3 border-b border-[var(--color-border)]">
           <span className="text-sm font-semibold text-[var(--color-text-heading)]">
-            About EasySchematic
+            About {NAME}
           </span>
           <button
             onClick={onClose}
@@ -73,7 +74,7 @@ export default function AboutDialog({ onClose }: { onClose: () => void }) {
           <img src="/favicon.svg" alt="" className="w-12 h-12" />
           <div>
             <div className="text-base font-semibold text-[var(--color-text-heading)]">
-              EasySchematic
+              {NAME}
             </div>
             <div className="text-xs text-[var(--color-text-muted)] mt-0.5">
               Version {version} ({shortHash}) ·{" "}
@@ -90,8 +91,8 @@ export default function AboutDialog({ onClose }: { onClose: () => void }) {
           </div>
 
           <p className="text-xs text-[var(--color-text)] leading-relaxed max-w-[320px]">
-            AV signal flow diagram tool for broadcast, live production, and AV
-            integration
+            Draw audiovisual signal diagrams, check them for technical faults and watch where each signal goes.
+            Made for teaching at CIFP Tartanga (Bilbao).
           </p>
 
           <div className="flex flex-col gap-1 text-xs text-[var(--color-text)]">
@@ -104,13 +105,9 @@ export default function AboutDialog({ onClose }: { onClose: () => void }) {
 
           <div className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs">
             {[
-              { label: "Website", href: "https://easyschematic.live" },
-              { label: "Docs", href: "https://docs.easyschematic.live" },
-              { label: "GitHub", href: "https://github.com/duremovich/EasySchematic" },
-              { label: "Device Database", href: "https://devices.easyschematic.live" },
-              { label: "Support", href: "mailto:support@easyschematic.live" },
-              { label: "Report a Bug", href: "https://github.com/duremovich/EasySchematic/issues" },
-              { label: "Discord", href: "https://discord.gg/dxXn3Jk2a6" },
+              { label: "Source code of this version", href: SOURCE_URL },
+              { label: "EasySchematic", href: "https://easyschematic.live" },
+              { label: "Original source code", href: "https://github.com/duremovich/EasySchematic" },
             ].map((link) => (
               <a
                 key={link.label}
@@ -127,7 +124,8 @@ export default function AboutDialog({ onClose }: { onClose: () => void }) {
           <div className="w-full h-px bg-[var(--color-border)]" />
 
           <div className="text-[11px] text-[var(--color-text-muted)] leading-relaxed">
-            <div>AGPL-3.0 &middot; &copy; 2025–2026 EasySchematic</div>
+            <div>Modified version of EasySchematic by duremovich, changed since December 2026. Not made or endorsed by its author.</div>
+            <div className="mt-0.5">AGPL-3.0 &middot; &copy; 2025–2026 EasySchematic &middot; changes &copy; 2026 CinemaFilmak</div>
             <div className="mt-0.5">Built with React, React Flow, and Zustand</div>
           </div>
         </div>

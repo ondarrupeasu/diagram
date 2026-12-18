@@ -7254,7 +7254,7 @@ export const useSchematicStore = create<SchematicState>((set, get) => ({
       if (!raw) {
         // Load default demo schematic for first-time visitors
         // Dynamically import to avoid bundling in the critical path
-        import("./defaultSchematic.json").then((mod) => {
+        import("./diagrams/examples/faults.json").then((mod) => {
           // Only load if still empty (no race with user actions)
           if (get().nodes.length > 0) return;
           const data = migrateSchematic(mod.default) as SchematicFile;

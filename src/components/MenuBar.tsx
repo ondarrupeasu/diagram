@@ -27,6 +27,7 @@ import SignalColorPanel from "./SignalColorPanel";
 import { useTheme } from "../hooks/useTheme";
 import { CheckButton } from "../diagrams/CheckPanel";
 import { EXAMPLE_IDS, openExample } from "../diagrams/examples";
+import { ACCOUNT, NAME } from "../diagrams/site";
 import { useCheck } from "../diagrams/state";
 import { TEXTS } from "../diagrams/texts";
 
@@ -250,7 +251,7 @@ export default function MenuBar() {
     try {
       const handle = await window.showSaveFilePicker({
         suggestedName: `${store.schematicName.replace(/[^a-zA-Z0-9-_ ]/g, "")}.json`,
-        types: [{ description: "EasySchematic files", accept: { "application/json": [".json"] } }],
+        types: [{ description: `${NAME} files`, accept: { "application/json": [".json"] } }],
       });
       return handle;
     } catch {
@@ -349,7 +350,7 @@ export default function MenuBar() {
       let handle: FileSystemFileHandle;
       try {
         [handle] = await window.showOpenFilePicker({
-          types: [{ description: "EasySchematic files", accept: { "application/json": [".json"] } }],
+          types: [{ description: `${NAME} files`, accept: { "application/json": [".json"] } }],
           multiple: false,
         });
       } catch {
@@ -614,9 +615,11 @@ export default function MenuBar() {
       { type: "item", label: "Save", shortcut: "Ctrl+S", onClick: handleSave },
       { type: "item", label: "Save As...", shortcut: "Ctrl+Shift+S", onClick: handleSaveAs },
       { type: "item", label: "Open...", shortcut: "Ctrl+O", onClick: handleOpen },
-      { type: "separator" },
-      { type: "item", label: cloudSaving ? "Saving..." : isOnline ? "Save to Cloud" : "Save to Cloud (Offline)", disabled: cloudSaving || !isOnline, onClick: handleCloudSave },
-      { type: "item", label: "My Schematics...", disabled: !isLoggedIn, title: isLoggedIn ? undefined : "Must be logged in", onClick: () => setShowSchematicBrowser(true) },
+      ...(ACCOUNT ? ([
+        { type: "separator" },
+        { type: "item", label: cloudSaving ? "Saving..." : isOnline ? "Save to Cloud" : "Save to Cloud (Offline)", disabled: cloudSaving || !isOnline, onClick: handleCloudSave },
+        { type: "item", label: "My Schematics...", disabled: !isLoggedIn, title: isLoggedIn ? undefined : "Must be logged in", onClick: () => setShowSchematicBrowser(true) },
+      ] as MenuEntry[]) : []),
       { type: "separator" },
       { type: "item", label: "Save Device Archive", onClick: handleSaveArchive },
       { type: "item", label: "Import Device Archive...", onClick: handleOpenArchive },
@@ -740,15 +743,7 @@ export default function MenuBar() {
       { type: "separator" },
       {
         type: "item",
-        label: "Landing Page",
-        onClick: () => {
-          localStorage.removeItem("easyschematic-skip-landing");
-          window.location.href = "/";
-        },
-      },
-      {
-        type: "item",
-        label: "About EasySchematic",
+        label: `About ${NAME}`,
         onClick: () => setShowAboutDialog(true),
       },
     ],
@@ -813,7 +808,7 @@ export default function MenuBar() {
           <div className="flex items-center gap-2 px-3 shrink-0">
             <img src="/favicon.svg" alt="" className="w-5 h-5" />
             <span className="text-xs font-semibold text-[var(--color-text-heading)] tracking-tight">
-              EasySchematic
+              {NAME}
             </span>
           </div>
           <div className="w-px h-5 bg-[var(--color-border)]" />
@@ -940,8 +935,8 @@ export default function MenuBar() {
               </svg>
             )}
           </button>
-          <div className="w-px h-5 bg-[var(--color-border)] mx-1" />
-          <UserMenuButton />
+          {ACCOUNT && <div className="w-px h-5 bg-[var(--color-border)] mx-1" />}
+          {ACCOUNT && <UserMenuButton />}
         </div>
       </div>
 
@@ -1052,7 +1047,7 @@ export default function MenuBar() {
 
           {/* Footer: user section */}
           <div className="border-t border-[var(--color-border)] px-4 py-3 shrink-0">
-            <UserMenuButton />
+            {ACCOUNT && <UserMenuButton />}
           </div>
         </div>
       )}

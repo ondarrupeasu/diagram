@@ -1,5 +1,6 @@
 import type { DeviceTemplate } from "./types";
 import upstreamData from "./deviceLibrary.fallback.json";
+import { ACCOUNT } from "./diagrams/site";
 import ownDevices from "./diagrams/tartangaDevices.json";
 import communityTypesFallback from "./communityTypes.fallback.json";
 import {
@@ -58,6 +59,7 @@ export function getCardsByFamily(family: string, extra: DeviceTemplate[] = []): 
 // ==================== AUTH & DRAFTS ====================
 
 export async function checkSession(): Promise<{ id: string; email: string; name: string | null } | null> {
+  if (!ACCOUNT) return null;
   try {
     const res = await fetch(`${API_URL}/auth/me`, { credentials: "include" });
     if (!res.ok) return null;

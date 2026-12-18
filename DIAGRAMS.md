@@ -11,7 +11,9 @@ Uso previsto: `diagrams.cinemafilmak.com`. **Sin publicar**: hace falta el OK de
 - **Equipos de Tartanga** que no estaban en su biblioteca (`tartangaDevices.json`).
 - Pruebas: `src/__tests__/diagramsCheck.test.ts`.
 
-Archivos suyos tocados, con lo mínimo: `App.tsx`, `MenuBar.tsx`, `OffsetEdge.tsx`, `templateApi.ts`.
+- **Identidad** (`site.ts`): nombre, icono, «About» con el crédito y el enlace al código. Sin cuenta, nube, envíos a su biblioteca ni página de presentación: sólo funcionan en su web. La biblioteca grande se sigue leyendo de `api.easyschematic.live`; sin conexión quedan los ~780 equipos incluidos.
+
+Archivos suyos tocados, con lo mínimo: `App.tsx`, `MenuBar.tsx`, `OffsetEdge.tsx`, `templateApi.ts`, `DeviceEditor.tsx`, `AboutDialog.tsx`, `ErrorBoundary.tsx`, `MobileGate.tsx`, `main.tsx`, `store.ts` (esquema inicial), `index.html`, `vite.config.ts`. Quitados: `LandingPage.tsx`, sus imágenes promocionales y sus workflows de GitHub.
 
 ## Traer sus mejoras
 Rama `master` = la suya, intacta. Rama `diagrams` = la nuestra. El remoto `upstream` tiene el push bloqueado.
@@ -19,9 +21,9 @@ Rama `master` = la suya, intacta. Rama `diagrams` = la nuestra. El remoto `upstr
     git fetch upstream && git merge upstream/master
     npx vitest run && npm run build
 
-## Antes de publicar
-- Nombre y logo propios, crédito al autor y aviso de versión modificada a la vista.
-- Enlace visible al código fuente de la versión publicada (lo exige la AGPL).
-- Decidir qué se hace con su «Log in» y su nube, que no funcionan desde otro dominio.
+## Publicar
+GitHub Pages, a mano, desde la acción «Publicar» (`.github/workflows/pages.yml`), como Puzzle y KeyLab. Cada vez con el OK de Alex y una línea en `missioncontrol/RELEASES.md`. El código publicado y la web salen del mismo commit: así se cumple la AGPL.
+
+- Primera vez: crear el repo público antes que el apunte DNS (`diagrams` CNAME `ondarrupeasu.github.io`), para que nadie ocupe el subdominio.
 - Escribir al autor (el texto lo aprueba Alex).
 - Este código no se copia a las apps de la suite.
