@@ -3,6 +3,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { check, parseMetres, portFormat, signalFlow, type CheckInput, type Format } from "../diagrams/rules";
 import { LANGS, TEXTS } from "../diagrams/texts";
 import tartanga from "../diagrams/examples/tartanga.json";
+import spot from "../diagrams/examples/spot.json";
 import faults from "../diagrams/examples/faults.json";
 import own from "../diagrams/tartangaDevices.json";
 import fixture from "../testSchematic/schematic.json";
@@ -239,6 +240,18 @@ describe("ejemplos y equipos propios", () => {
     expect(run(s.nodes, s.edges).filter((i) => i.severity !== "info").map((i) => [i.code, i.args])).toEqual([]);
     const flow = signalFlow({ nodes: s.nodes, edges: s.edges, format: "hd" });
     expect(s.edges.filter((e) => !flow.has(e.id))).toEqual([]);
+  });
+  it("Spot Astea 2026: sin fallos, y cada cable en el sentido del diagrama original", () => {
+    const s = load(spot);
+    expect(run(s.nodes, s.edges).filter((i) => i.severity !== "info").map((i) => [i.code, i.args])).toEqual([]);
+    const flow = signalFlow({ nodes: s.nodes, edges: s.edges, format: "hd" });
+    expect(s.edges.map((e) => flow.get(e.id))).toEqual(spot.edges.map(() => "forward"));
+    expect(notes(s.nodes, s.edges)).not.toContain("alone");
+  });
+  it("dos tomas USB «de salida» unidas no son un fallo: el USB va en los dos sentidos", () => {
+    const u = (id: string) => dev(id, id, "computer", [["u", "usb", "output", "usb-c"]]), e = wire("a/u", "b/u", { signalType: "usb" });
+    expect(codes([u("a"), u("b")], [e])).toEqual([]);
+    expect(signalFlow({ nodes: [u("a"), u("b")], edges: [e], format: "hd" }).get(e.id)).toBe("both");
   });
   it("el ejemplo con fallos los tiene", () => {
     const s = load(faults);

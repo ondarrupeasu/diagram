@@ -1,0 +1,1213 @@
+{
+ "version": 44,
+ "name": "Spot Astea 2026",
+ "nodes": [
+  {
+   "id": "room-1",
+   "type": "room",
+   "position": {
+    "x": 1460,
+    "y": 220
+   },
+   "data": {
+    "label": "ESZENATOKIA"
+   },
+   "style": {
+    "width": 760,
+    "height": 360
+   },
+   "zIndex": -1
+  },
+  {
+   "id": "sdi2hdmi",
+   "type": "device",
+   "position": {
+    "x": 60,
+    "y": 60
+   },
+   "parentId": "room-1",
+   "data": {
+    "label": "SDI → HDMI",
+    "deviceType": "converter",
+    "ports": [
+     {
+      "id": "port-2780",
+      "label": "SDI In",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "port-2781",
+      "label": "HDMI Out",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "port-2782",
+      "label": "SDI Loop",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "BMD SDI→HDMI",
+    "templateId": "c0a80101-0006-4000-8000-000000000006",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design"
+   }
+  },
+  {
+   "id": "proj",
+   "type": "device",
+   "position": {
+    "x": 300,
+    "y": 60
+   },
+   "parentId": "room-1",
+   "data": {
+    "label": "Proiektorea",
+    "deviceType": "projector",
+    "ports": [
+     {
+      "id": "1b20a88c",
+      "label": "IN 1",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "2633c162",
+      "label": "RS-232",
+      "signalType": "serial",
+      "direction": "bidirectional",
+      "connectorType": "db9"
+     },
+     {
+      "id": "99a741d9",
+      "label": "Ethernet",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "Projector",
+    "templateId": "78b06a4a-8009-48b2-9272-dcba43607bd8",
+    "templateVersion": 2,
+    "manufacturer": "Generic"
+   }
+  },
+  {
+   "id": "screen",
+   "type": "device",
+   "position": {
+    "x": 560,
+    "y": 60
+   },
+   "parentId": "room-1",
+   "data": {
+    "label": "Pantaila",
+    "deviceType": "screen",
+    "ports": [],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "spkL",
+   "type": "device",
+   "position": {
+    "x": 60,
+    "y": 240
+   },
+   "parentId": "room-1",
+   "data": {
+    "label": "L",
+    "deviceType": "speaker",
+    "ports": [
+     {
+      "id": "a79781c1",
+      "label": "Audio In",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "combo-xlr-trs"
+     },
+     {
+      "id": "1f67f8b4",
+      "label": "Power In",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "Generic Speaker (Powered)",
+    "templateId": "932d0d5e-29e7-441a-884c-648282cdb5e1",
+    "templateVersion": 1,
+    "manufacturer": "Generic"
+   }
+  },
+  {
+   "id": "spkR",
+   "type": "device",
+   "position": {
+    "x": 300,
+    "y": 240
+   },
+   "parentId": "room-1",
+   "data": {
+    "label": "R",
+    "deviceType": "speaker",
+    "ports": [
+     {
+      "id": "a79781c1",
+      "label": "Audio In",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "combo-xlr-trs"
+     },
+     {
+      "id": "1f67f8b4",
+      "label": "Power In",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "Generic Speaker (Powered)",
+    "templateId": "932d0d5e-29e7-441a-884c-648282cdb5e1",
+    "templateVersion": 1,
+    "manufacturer": "Generic"
+   }
+  },
+  {
+   "id": "lights",
+   "type": "device",
+   "position": {
+    "x": 560,
+    "y": 240
+   },
+   "parentId": "room-1",
+   "data": {
+    "label": "Eszenatokiko argiak",
+    "deviceType": "led-fixture",
+    "ports": [
+     {
+      "id": "dmx-in",
+      "label": "DMX IN",
+      "signalType": "dmx",
+      "direction": "input"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "desk",
+   "type": "device",
+   "position": {
+    "x": 840,
+    "y": 60
+   },
+   "data": {
+    "label": "Argi mahaia",
+    "deviceType": "lighting-console",
+    "ports": [
+     {
+      "id": "dmx-out",
+      "label": "DMX OUT",
+      "signalType": "dmx",
+      "direction": "output"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "panel",
+   "type": "device",
+   "position": {
+    "x": 1440,
+    "y": 60
+   },
+   "data": {
+    "label": "Argi panela (PowerCon)",
+    "deviceType": "wall-plate",
+    "ports": [
+     {
+      "id": "dmx-in",
+      "label": "DMX IN",
+      "signalType": "dmx",
+      "direction": "input"
+     },
+     {
+      "id": "dmx-out",
+      "label": "DMX OUT",
+      "signalType": "dmx",
+      "direction": "output"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "wrapLabel": true
+   }
+  },
+  {
+   "id": "camL",
+   "type": "device",
+   "position": {
+    "x": 60,
+    "y": 280
+   },
+   "data": {
+    "label": "CAM LEFT / KISSCAM",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "hdmi-out",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "wrapLabel": true
+   }
+  },
+  {
+   "id": "tx",
+   "type": "device",
+   "position": {
+    "x": 320,
+    "y": 280
+   },
+   "data": {
+    "label": "Hollyland TX",
+    "deviceType": "wireless-video",
+    "ports": [
+     {
+      "id": "tpl-0",
+      "label": "SDI IN",
+      "signalType": "sdi",
+      "direction": "input",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "tpl-1",
+      "label": "HDMI IN",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "tpl-2",
+      "label": "USB C",
+      "signalType": "usb",
+      "direction": "input",
+      "connectorType": "usb-c"
+     },
+     {
+      "id": "tpl-3",
+      "label": "DC IN",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "barrel"
+     },
+     {
+      "id": "tpl-4",
+      "label": "RF",
+      "signalType": "rf",
+      "direction": "output",
+      "connectorType": "wireless"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "Hollyland Pyro S Transmitter",
+    "templateId": "00e60360-b5ee-4faf-b097-63f6a6d4d5a8",
+    "templateVersion": 1,
+    "manufacturer": "Hollyland"
+   }
+  },
+  {
+   "id": "rx",
+   "type": "device",
+   "position": {
+    "x": 60,
+    "y": 640
+   },
+   "data": {
+    "label": "Hollyland RX",
+    "deviceType": "wireless-video",
+    "ports": [
+     {
+      "id": "tpl-0",
+      "label": "RF",
+      "signalType": "rf",
+      "direction": "input",
+      "connectorType": "wireless"
+     },
+     {
+      "id": "tpl-1",
+      "label": "DC IN",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "barrel"
+     },
+     {
+      "id": "tpl-2",
+      "label": "SDI OUT",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "tpl-3",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "tpl-4",
+      "label": "USB C",
+      "signalType": "usb",
+      "direction": "output",
+      "connectorType": "usb-c"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "Hollyland Pyro S Receiver",
+    "templateId": "007b5f5b-832a-4b41-8205-9f166d74372b",
+    "templateVersion": 1,
+    "manufacturer": "Hollyland"
+   }
+  },
+  {
+   "id": "split4",
+   "type": "device",
+   "position": {
+    "x": 320,
+    "y": 640
+   },
+   "data": {
+    "label": "Splitter HDMI 1→4",
+    "deviceType": "hdmi-splitter",
+    "ports": [
+     {
+      "id": "85c4a8bb",
+      "label": "IN 1",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "4b9d05d4",
+      "label": "OUT 1",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "5a745d27",
+      "label": "OUT 2",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "05c2213c",
+      "label": "OUT 3",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "d00723d8",
+      "label": "OUT 4",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "HDMI 4K Splitter 1 in 4 Out",
+    "templateId": "2467ebd6-7731-4295-817c-50207c63b3a9",
+    "templateVersion": 1,
+    "manufacturer": "Generic"
+   }
+  },
+  {
+   "id": "cap",
+   "type": "device",
+   "position": {
+    "x": 320,
+    "y": 860
+   },
+   "data": {
+    "label": "HDMI → USB",
+    "deviceType": "capture-card",
+    "ports": [
+     {
+      "id": "hdmi-in",
+      "label": "INPUT",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "usb-out",
+      "label": "OUTPUT",
+      "signalType": "usb",
+      "direction": "output",
+      "connectorType": "usb-a"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "player",
+   "type": "device",
+   "position": {
+    "x": 580,
+    "y": 640
+   },
+   "data": {
+    "label": "PLAYER",
+    "deviceType": "computer",
+    "ports": [
+     {
+      "id": "usb",
+      "label": "USB",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "hdmi",
+      "label": "HDMI",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "audio",
+      "label": "AUDIO",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-eighth"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "audio",
+   "type": "device",
+   "position": {
+    "x": 840,
+    "y": 380
+   },
+   "data": {
+    "label": "Soinu mahaia",
+    "deviceType": "audio-mixer",
+    "ports": [
+     {
+      "id": "in",
+      "label": "IN",
+      "signalType": "analog-audio",
+      "direction": "input"
+     },
+     {
+      "id": "main-l",
+      "label": "MAIN L",
+      "signalType": "analog-audio",
+      "direction": "output"
+     },
+     {
+      "id": "main-r",
+      "label": "MAIN R",
+      "signalType": "analog-audio",
+      "direction": "output"
+     },
+     {
+      "id": "out-2",
+      "label": "OUT 2",
+      "signalType": "analog-audio",
+      "direction": "output"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "split2",
+   "type": "device",
+   "position": {
+    "x": 840,
+    "y": 640
+   },
+   "data": {
+    "label": "Splitter HDMI 1→2",
+    "deviceType": "hdmi-splitter",
+    "ports": [
+     {
+      "id": "c29fd9bd",
+      "label": "IN 1",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "6b1b8be1",
+      "label": "OUT 1",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "df6ddb60",
+      "label": "OUT 2",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "HDMI Splitter 1 in 2 out",
+    "templateId": "ebc61ecf-da73-4a22-9cb9-362ead20cf7c",
+    "templateVersion": 2,
+    "manufacturer": "Generic"
+   }
+  },
+  {
+   "id": "hdmi2sdi",
+   "type": "device",
+   "position": {
+    "x": 1140,
+    "y": 620
+   },
+   "data": {
+    "label": "HDMI → SDI",
+    "deviceType": "converter",
+    "ports": [
+     {
+      "id": "port-2783",
+      "label": "HDMI In",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "port-2784",
+      "label": "SDI Out",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     },
+     {
+      "id": "port-2785",
+      "label": "SDI Out 2",
+      "signalType": "sdi",
+      "direction": "output",
+      "connectorType": "bnc"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "BMD HDMI→SDI",
+    "templateId": "c0a80101-0007-4000-8000-000000000007",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design"
+   }
+  },
+  {
+   "id": "gen",
+   "type": "device",
+   "position": {
+    "x": 840,
+    "y": 860
+   },
+   "data": {
+    "label": "General",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "hdmi-out",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "camR",
+   "type": "device",
+   "position": {
+    "x": 840,
+    "y": 980
+   },
+   "data": {
+    "label": "CAM RIGHT",
+    "deviceType": "camera",
+    "ports": [
+     {
+      "id": "hdmi-out",
+      "label": "HDMI OUT",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "atem",
+   "type": "device",
+   "position": {
+    "x": 1140,
+    "y": 760
+   },
+   "data": {
+    "label": "ATEM Mini Pro",
+    "deviceType": "switcher",
+    "ports": [
+     {
+      "id": "port-325",
+      "label": "HDMI In 1",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "port-326",
+      "label": "HDMI In 2",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "port-327",
+      "label": "HDMI In 3",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "port-328",
+      "label": "HDMI In 4",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "port-329",
+      "label": "HDMI Out",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "port-330",
+      "label": "USB-C Out",
+      "signalType": "usb",
+      "direction": "output",
+      "connectorType": "usb-c"
+     },
+     {
+      "id": "port-331",
+      "label": "Mic In 1",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-eighth"
+     },
+     {
+      "id": "port-332",
+      "label": "Mic In 2",
+      "signalType": "analog-audio",
+      "direction": "input",
+      "connectorType": "trs-eighth"
+     },
+     {
+      "id": "port-333",
+      "label": "Ethernet",
+      "signalType": "ethernet",
+      "direction": "bidirectional",
+      "connectorType": "rj45"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "ATEM Mini Pro",
+    "templateId": "c0a80101-030f-4000-8000-000000000737",
+    "templateVersion": 1,
+    "manufacturer": "Blackmagic Design"
+   }
+  },
+  {
+   "id": "mv",
+   "type": "device",
+   "position": {
+    "x": 1440,
+    "y": 700
+   },
+   "data": {
+    "label": "MULTIVIEW",
+    "deviceType": "display",
+    "ports": [
+     {
+      "id": "b21dee41",
+      "label": "HDMI In",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "22065b88",
+      "label": "DP In",
+      "signalType": "displayport",
+      "direction": "input",
+      "connectorType": "displayport"
+     },
+     {
+      "id": "9fc39277",
+      "label": "Power In",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "Generic Display",
+    "templateId": "4ea2741a-0907-4965-a9d1-56847f6da03b",
+    "templateVersion": 1,
+    "manufacturer": "Generic"
+   }
+  },
+  {
+   "id": "obs",
+   "type": "device",
+   "position": {
+    "x": 1440,
+    "y": 860
+   },
+   "data": {
+    "label": "OBS",
+    "deviceType": "computer",
+    "ports": [
+     {
+      "id": "usb",
+      "label": "USB",
+      "signalType": "usb",
+      "direction": "bidirectional"
+     },
+     {
+      "id": "hdmi",
+      "label": "HDMI",
+      "signalType": "hdmi",
+      "direction": "output",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "audio",
+      "label": "AUDIO",
+      "signalType": "analog-audio",
+      "direction": "output",
+      "connectorType": "trs-eighth"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true
+   }
+  },
+  {
+   "id": "pgm",
+   "type": "device",
+   "position": {
+    "x": 1680,
+    "y": 860
+   },
+   "data": {
+    "label": "Streaming PGRM",
+    "deviceType": "display",
+    "ports": [
+     {
+      "id": "b21dee41",
+      "label": "HDMI In",
+      "signalType": "hdmi",
+      "direction": "input",
+      "connectorType": "hdmi"
+     },
+     {
+      "id": "22065b88",
+      "label": "DP In",
+      "signalType": "displayport",
+      "direction": "input",
+      "connectorType": "displayport"
+     },
+     {
+      "id": "9fc39277",
+      "label": "Power In",
+      "signalType": "power",
+      "direction": "input",
+      "connectorType": "iec"
+     }
+    ],
+    "fitWidth": true,
+    "showOnlyConnectedPorts": true,
+    "model": "Generic Display",
+    "templateId": "4ea2741a-0907-4965-a9d1-56847f6da03b",
+    "templateVersion": 1,
+    "manufacturer": "Generic"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "edge-1",
+   "source": "camL",
+   "sourceHandle": "hdmi-out",
+   "target": "tx",
+   "targetHandle": "tpl-1",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-2",
+   "source": "tx",
+   "sourceHandle": "tpl-4",
+   "target": "rx",
+   "targetHandle": "tpl-0",
+   "data": {
+    "signalType": "rf",
+    "lineStyle": "dashed"
+   },
+   "style": {
+    "stroke": "var(--color-rf)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-3",
+   "source": "rx",
+   "sourceHandle": "tpl-3",
+   "target": "split4",
+   "targetHandle": "85c4a8bb",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-4",
+   "source": "split4",
+   "sourceHandle": "4b9d05d4",
+   "target": "cap",
+   "targetHandle": "hdmi-in",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-5",
+   "source": "cap",
+   "sourceHandle": "usb-out",
+   "target": "player",
+   "targetHandle": "usb-in",
+   "data": {
+    "signalType": "usb"
+   },
+   "style": {
+    "stroke": "var(--color-usb)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-6",
+   "source": "split4",
+   "sourceHandle": "5a745d27",
+   "target": "atem",
+   "targetHandle": "port-326",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-7",
+   "source": "player",
+   "sourceHandle": "hdmi",
+   "target": "split2",
+   "targetHandle": "c29fd9bd",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-8",
+   "source": "player",
+   "sourceHandle": "audio",
+   "target": "audio",
+   "targetHandle": "in",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-9",
+   "source": "split2",
+   "sourceHandle": "6b1b8be1",
+   "target": "hdmi2sdi",
+   "targetHandle": "port-2783",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-10",
+   "source": "split2",
+   "sourceHandle": "df6ddb60",
+   "target": "atem",
+   "targetHandle": "port-325",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-11",
+   "source": "hdmi2sdi",
+   "sourceHandle": "port-2784",
+   "target": "sdi2hdmi",
+   "targetHandle": "port-2780",
+   "data": {
+    "signalType": "sdi"
+   },
+   "style": {
+    "stroke": "var(--color-sdi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-12",
+   "source": "sdi2hdmi",
+   "sourceHandle": "port-2781",
+   "target": "proj",
+   "targetHandle": "1b20a88c",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-13",
+   "source": "audio",
+   "sourceHandle": "main-l",
+   "target": "spkL",
+   "targetHandle": "a79781c1",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-14",
+   "source": "audio",
+   "sourceHandle": "main-r",
+   "target": "spkR",
+   "targetHandle": "a79781c1",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-15",
+   "source": "audio",
+   "sourceHandle": "out-2",
+   "target": "atem",
+   "targetHandle": "port-331",
+   "data": {
+    "signalType": "analog-audio"
+   },
+   "style": {
+    "stroke": "var(--color-analog-audio)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-16",
+   "source": "gen",
+   "sourceHandle": "hdmi-out",
+   "target": "atem",
+   "targetHandle": "port-327",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-17",
+   "source": "camR",
+   "sourceHandle": "hdmi-out",
+   "target": "atem",
+   "targetHandle": "port-328",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-18",
+   "source": "atem",
+   "sourceHandle": "port-329",
+   "target": "mv",
+   "targetHandle": "b21dee41",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-19",
+   "source": "atem",
+   "sourceHandle": "port-330",
+   "target": "obs",
+   "targetHandle": "usb-in",
+   "data": {
+    "signalType": "usb"
+   },
+   "style": {
+    "stroke": "var(--color-usb)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-20",
+   "source": "obs",
+   "sourceHandle": "hdmi",
+   "target": "pgm",
+   "targetHandle": "b21dee41",
+   "data": {
+    "signalType": "hdmi"
+   },
+   "style": {
+    "stroke": "var(--color-hdmi)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-21",
+   "source": "desk",
+   "sourceHandle": "dmx-out",
+   "target": "panel",
+   "targetHandle": "dmx-in",
+   "data": {
+    "signalType": "dmx"
+   },
+   "style": {
+    "stroke": "var(--color-dmx)",
+    "strokeWidth": 2
+   }
+  },
+  {
+   "id": "edge-22",
+   "source": "panel",
+   "sourceHandle": "dmx-out",
+   "target": "lights",
+   "targetHandle": "dmx-in",
+   "data": {
+    "signalType": "dmx"
+   },
+   "style": {
+    "stroke": "var(--color-dmx)",
+    "strokeWidth": 2
+   }
+  }
+ ],
+ "signalColors": {
+  "sdi": "#ff0000",
+  "hdmi": "#0000ff",
+  "analog-audio": "#0fb800",
+  "dmx": "#d709e6",
+  "usb": "#560085"
+ },
+ "distanceSettings": {
+  "unit": "m",
+  "slackPercent": 15,
+  "slackFixed": 0
+ }
+}

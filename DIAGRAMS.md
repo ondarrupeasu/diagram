@@ -7,7 +7,7 @@ Uso previsto: `diagrams.cinemafilmak.com`. **Sin publicar**: hace falta el OK de
 ## Lo añadido (`src/diagrams/`)
 - **Comprobar** (`rules.ts`, `texts.ts`, `CheckPanel.tsx`, `insertConverter.ts`): señales, conectores, distancias y HD/4K, con el porqué y el arreglo. ES/EU/EN (el euskera, sin revisar).
 - **Ver señal** (`SignalFlow.tsx`, `flow.css`, `signalFlow()` en `rules.ts`): animación del sentido de la señal. Se apaga sola al exportar.
-- **Ejemplos** (`examples/`): plató de Tartanga y ejemplo con fallos, en el menú File.
+- **Ejemplos** (`examples/`): plató de Tartanga, Spot Astea 2026 (pasado a mano del draw.io de Alex) y ejemplo con fallos, en el menú File. Decidir con Alex cuáles se publican.
 - **Equipos de Tartanga** que no estaban en su biblioteca (`tartangaDevices.json`).
 - Pruebas: `src/__tests__/diagramsCheck.test.ts`.
 

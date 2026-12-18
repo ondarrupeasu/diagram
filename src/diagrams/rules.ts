@@ -303,7 +303,7 @@ export function check(input: CheckInput): Issue[] {
       else if (sa === "analog-audio" && sb === "speaker-level") add("error", "amp", args, run.cables);
       else if (sa === "speaker-level" && sb === "analog-audio") add("error", "spkline", args, run.cables);
       else add("error", pa.connectorType && pa.connectorType === pb.connectorType ? "sameplug" : "signal", args, run.cables);
-    } else if (sound && !NETWORK_SIGNAL_TYPES.has(sa) && pa.direction === pb.direction && pa.direction !== "bidirectional") {
+    } else if (sound && !TWO_WAY.has(sa) && pa.direction === pb.direction && pa.direction !== "bidirectional") {
       sound = false;
       add("error", pa.direction === "output" ? "outout" : "inin", names, run.cables);
     }
@@ -344,7 +344,7 @@ export function check(input: CheckInput): Issue[] {
   if (setHd.size) add("info", "set-hd", { l: [...setHd].map(label).join(", ") }, [], [...setHd]);
   if (unknown.size) add("info", "unknown4k", { l: [...unknown].map(label).join(", ") }, [], [...unknown]);
   if (over4k.length) add("info", "long4k", { n: over4k.length, l: LIMITS.sdi4k }, over4k);
-  const alone = [...g.data].filter(([id, d]) => !g.cablesOf(id).length && !d.offCanvas && !d.isSpare && !d.isCableAccessory).map(([id]) => id);
+  const alone = [...g.data].filter(([id, d]) => d.ports.length > 0 && !g.cablesOf(id).length && !d.offCanvas && !d.isSpare && !d.isCableAccessory).map(([id]) => id);
   if (alone.length) add("info", "alone", { l: alone.map(label).join(", "), n: alone.length }, [], alone);
   const real = g.cables.filter((c) => !c.direct && !isPower(g.signal(c.a)) && !isAir(g.port(c.a)!, g.signal(c.a)));
   const missing = real.filter((c) => c.length === undefined);
@@ -371,7 +371,7 @@ export function signalFlow(input: CheckInput): Map<string, Flow> {
     run.cables.forEach((c) => done.add(c));
     const aSends = pa.direction === "output" || pb.direction === "input";
     const bSends = pb.direction === "output" || pa.direction === "input";
-    const both = !aSends && !bSends && TWO_WAY.has(g.signal(run.a));
+    const both = aSends === bSends && TWO_WAY.has(g.signal(run.a));
     for (const { cable: c, drawn } of g.trace(run, run.a)) {
       const f: Flow = both ? "both" : (bSends && !aSends) !== drawn ? "forward" : "back";
       for (const id of c.ids) flow.set(id, f);

@@ -6,7 +6,7 @@ export type Lang = "es" | "eu" | "en";
 export const LANGS: Lang[] = ["es", "eu", "en"];
 type Entry = [what: string, why: string, how: string];
 interface Pack {
-  ui: Record<"tartanga" | "faults" | "replace" | "check" | "flow" | "flowHint" | "title" | "ok" | "okNote" | "errors" | "warnings" | "notes" | "format" | "hd" | "uhd" | "why" | "how" | "show" | "close" | "fixFailed" | "empty" | "limits", string>;
+  ui: Record<"tartanga" | "spot" | "faults" | "replace" | "check" | "flow" | "flowHint" | "title" | "ok" | "okNote" | "errors" | "warnings" | "notes" | "format" | "hd" | "uhd" | "why" | "how" | "show" | "close" | "fixFailed" | "empty" | "limits", string>;
   fix: Record<ConverterKind, string>;
   signals: Record<string, string>;
   issues: Record<IssueCode, Entry>;
@@ -14,7 +14,7 @@ interface Pack {
 
 export const TEXTS: Record<Lang, Pack> = {
   es: {
-    ui: { tartanga: "Plató de Tartanga", faults: "Ejemplo con fallos", replace: "Se va a sustituir el esquema que tienes abierto. Lo que no hayas guardado se pierde. ¿Seguir?", check: "Comprobar", flow: "Ver señal", flowHint: "Anima los cables en el sentido de la señal. Los que tienen un fallo salen cortados y con un aspa.", title: "Comprobar el esquema", ok: "No he encontrado fallos", okNote: "Solo reviso señales, conectores, distancias y HD/4K. No sustituye a probarlo con los equipos.",
+    ui: { tartanga: "Plató de Tartanga", spot: "Spot Astea 2026", faults: "Ejemplo con fallos", replace: "Se va a sustituir el esquema que tienes abierto. Lo que no hayas guardado se pierde. ¿Seguir?", check: "Comprobar", flow: "Ver señal", flowHint: "Anima los cables en el sentido de la señal. Los que tienen un fallo salen cortados y con un aspa.", title: "Comprobar el esquema", ok: "No he encontrado fallos", okNote: "Solo reviso señales, conectores, distancias y HD/4K. No sustituye a probarlo con los equipos.",
       errors: "Fallos", warnings: "Para revisar", notes: "Notas", format: "Trabajo en", hd: "HD", uhd: "4K", why: "Por qué", how: "Cómo se arregla", show: "Ver en el esquema", close: "Cerrar",
       fixFailed: "No he podido colocar el conversor. Búscalo en la biblioteca y ponlo a mano.", empty: "Coloca equipos y únelos con cables para poder comprobarlos.",
       limits: "Las distancias son orientativas: dependen de la calidad del cable." },
@@ -46,7 +46,7 @@ export const TEXTS: Record<Lang, Pack> = {
     },
   },
   eu: {
-    ui: { tartanga: "Tartangako platoa", faults: "Akatsak dituen adibidea", replace: "Irekita duzun eskema ordeztuko da. Gorde ez duzuna galdu egingo da. Jarraitu?", check: "Egiaztatu", flow: "Ikusi seinalea", flowHint: "Kableak seinalearen noranzkoan animatzen ditu. Akatsa dutenak etenda eta gurutze batekin agertzen dira.", title: "Egiaztatu eskema", ok: "Ez dut akatsik aurkitu", okNote: "Seinaleak, konektoreak, distantziak eta HD/4K baino ez ditut begiratzen. Ekipoekin probatzea beharrezkoa da.",
+    ui: { tartanga: "Tartangako platoa", spot: "Spot Astea 2026", faults: "Akatsak dituen adibidea", replace: "Irekita duzun eskema ordeztuko da. Gorde ez duzuna galdu egingo da. Jarraitu?", check: "Egiaztatu", flow: "Ikusi seinalea", flowHint: "Kableak seinalearen noranzkoan animatzen ditu. Akatsa dutenak etenda eta gurutze batekin agertzen dira.", title: "Egiaztatu eskema", ok: "Ez dut akatsik aurkitu", okNote: "Seinaleak, konektoreak, distantziak eta HD/4K baino ez ditut begiratzen. Ekipoekin probatzea beharrezkoa da.",
       errors: "Akatsak", warnings: "Berrikusteko", notes: "Oharrak", format: "Lan-formatua", hd: "HD", uhd: "4K", why: "Zergatik", how: "Nola konpondu", show: "Ikusi eskeman", close: "Itxi",
       fixFailed: "Ezin izan dut bihurgailua jarri. Bilatu liburutegian eta jarri eskuz.", empty: "Jarri ekipoak eta lotu kableekin, egiaztatu ahal izateko.",
       limits: "Distantziak gutxi gorabeherakoak dira: kablearen kalitatearen araberakoak." },
@@ -78,7 +78,7 @@ export const TEXTS: Record<Lang, Pack> = {
     },
   },
   en: {
-    ui: { tartanga: "Tartanga studio", faults: "Example with faults", replace: "This replaces the schematic you have open. Anything unsaved is lost. Continue?", check: "Check", flow: "Show signal", flowHint: "Animates cables in the direction of the signal. Faulty ones are shown broken, with a cross.", title: "Check the diagram", ok: "No faults found", okNote: "This only checks signals, connectors, distances and HD/4K. It doesn't replace testing the real gear.",
+    ui: { tartanga: "Tartanga studio", spot: "Spot Astea 2026", faults: "Example with faults", replace: "This replaces the schematic you have open. Anything unsaved is lost. Continue?", check: "Check", flow: "Show signal", flowHint: "Animates cables in the direction of the signal. Faulty ones are shown broken, with a cross.", title: "Check the diagram", ok: "No faults found", okNote: "This only checks signals, connectors, distances and HD/4K. It doesn't replace testing the real gear.",
       errors: "Faults", warnings: "To review", notes: "Notes", format: "Working in", hd: "HD", uhd: "4K", why: "Why", how: "How to fix it", show: "Show on diagram", close: "Close",
       fixFailed: "I couldn't place the converter. Find it in the library and add it by hand.", empty: "Place some devices and connect them so they can be checked.",
       limits: "Distances are guidelines: they depend on cable quality." },

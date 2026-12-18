@@ -5,6 +5,7 @@ import { TEXTS, type Lang } from "./texts";
 /** Cada esquema se descarga sólo al abrirlo. */
 const FILES = {
   tartanga: () => import("./examples/tartanga.json"),
+  spot: () => import("./examples/spot.json"),
   faults: () => import("./examples/faults.json"),
 };
 export type ExampleId = keyof typeof FILES;
