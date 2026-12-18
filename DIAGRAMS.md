@@ -11,7 +11,7 @@ Uso previsto: `diagrams.cinemafilmak.com`. **Sin publicar**: hace falta el OK de
 - **Equipos de Tartanga** que no estaban en su biblioteca (`tartangaDevices.json`).
 - Pruebas: `src/__tests__/diagramsCheck.test.ts`.
 
-- **Identidad** (`site.ts`): nombre, icono, «About» con el crédito y el enlace al código. Sin cuenta, nube, envíos a su biblioteca ni página de presentación: sólo funcionan en su web. La biblioteca grande se sigue leyendo de `api.easyschematic.live`; sin conexión quedan los ~780 equipos incluidos.
+- **Identidad** (`site.ts`): nombre, icono, «About» con el crédito y el enlace al código. Sin cuenta, nube, envíos a su biblioteca ni página de presentación: sólo funcionan en su web. La biblioteca grande se sigue leyendo de `api.easyschematic.live`; sin conexión quedan los 568 incluidos, más la copia que guarda el navegador tras la primera visita.
 
 Archivos suyos tocados, con lo mínimo: `App.tsx`, `MenuBar.tsx`, `OffsetEdge.tsx`, `templateApi.ts`, `DeviceEditor.tsx`, `AboutDialog.tsx`, `ErrorBoundary.tsx`, `MobileGate.tsx`, `main.tsx`, `store.ts` (esquema inicial), `index.html`, `vite.config.ts`. Quitados: `LandingPage.tsx`, sus imágenes promocionales y sus workflows de GitHub.
 
