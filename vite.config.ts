@@ -49,8 +49,8 @@ export default defineConfig({
         ],
       },
       manifest: {
-        name: 'Diagrams — esquemas audiovisuales',
-        short_name: 'Diagrams',
+        name: 'Diagram — esquemas audiovisuales',
+        short_name: 'Diagram',
         description: 'Dibuja esquemas de señal audiovisual, comprueba sus fallos y mira por dónde va cada señal.',
         theme_color: '#14171d',
         background_color: '#14171d',

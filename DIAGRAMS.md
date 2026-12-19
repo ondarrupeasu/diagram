@@ -1,8 +1,8 @@
-# Diagrams — qué es nuestro y qué es de EasySchematic
+# Diagram — qué es nuestro y qué es de EasySchematic
 
 Versión modificada de [EasySchematic](https://github.com/duremovich/EasySchematic) (v0.45.0, commit `31c156e`), de duremovich.
 Licencia **AGPL-3.0** (ver `LICENSE`), también para lo añadido aquí. Modificada desde el 19-12-2026.
-Web: `diagrams.cinemafilmak.com`.
+Web: `diagram.cinemafilmak.com` (hasta el 19-12-2026, «Diagrams» en `diagrams.`; la carpeta, la rama y `src/diagrams/` conservan ese nombre).
 
 ## Lo añadido (`src/diagrams/`)
 - **Comprobar** (`rules.ts`, `texts.ts`, `CheckPanel.tsx`, `insertConverter.ts`): señales, conectores, distancias y HD/4K, con el porqué y el arreglo. ES/EU/EN (el euskera, sin revisar).
@@ -24,6 +24,6 @@ Rama `master` = la suya, intacta (sólo en local). Rama `diagrams` = la nuestra 
 ## Publicar
 GitHub Pages, a mano, desde la acción «Publicar» (`.github/workflows/pages.yml`), como Puzzle y KeyLab. Cada vez con el OK de Alex y una línea en `missioncontrol/RELEASES.md`. El código publicado y la web salen del mismo commit: así se cumple la AGPL.
 
-- Primera vez: crear el repo público antes que el apunte DNS (`diagrams` CNAME `ondarrupeasu.github.io`), para que nadie ocupe el subdominio.
+- Primera vez: crear el repo público antes que el apunte DNS (`diagram` CNAME `ondarrupeasu.github.io`), para que nadie ocupe el subdominio.
 - Escribir al autor (el texto lo aprueba Alex).
 - Este código no se copia a las apps de la suite.

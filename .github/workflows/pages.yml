@@ -1,4 +1,4 @@
-# Publica esta versión en https://diagrams.cinemafilmak.com. Sólo a mano: cada publicación lleva el OK de Alex.
+# Publica esta versión en https://diagram.cinemafilmak.com. Sólo a mano: cada publicación lleva el OK de Alex.
 name: Publicar
 on:
   workflow_dispatch:

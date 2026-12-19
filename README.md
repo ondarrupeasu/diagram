@@ -1,10 +1,10 @@
-# Diagrams
+# Diagram
 
 Versión modificada de [EasySchematic](https://github.com/duremovich/EasySchematic), de duremovich, para enseñar esquemas de señal audiovisual en el CIFP Tartanga (Bilbao). Añade **Comprobar** (fallos técnicos, con el porqué y cómo se arreglan) y **Ver señal** (animación del recorrido). No la hace ni la respalda el autor original.
 
 *A modified version of EasySchematic for teaching AV signal flow: it finds technical faults, explains them and animates the signal path. Not made or endorsed by the original author.*
 
-Web: https://diagrams.cinemafilmak.com · Cambios / changes: [DIAGRAMS.md](DIAGRAMS.md) · Licencia / licence: [AGPL-3.0](LICENSE)
+Web: https://diagram.cinemafilmak.com · Cambios / changes: [DIAGRAMS.md](DIAGRAMS.md) · Licencia / licence: [AGPL-3.0](LICENSE)
 
 ---
 
