@@ -1200,10 +1200,10 @@
  ],
  "signalColors": {
   "sdi": "#ff0000",
-  "hdmi": "#0000ff",
+  "hdmi": "#3b74ff",
   "analog-audio": "#0fb800",
   "dmx": "#d709e6",
-  "usb": "#560085"
+  "usb": "#9b51e8"
  },
  "distanceSettings": {
   "unit": "m",
