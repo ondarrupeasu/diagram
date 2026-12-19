@@ -29,7 +29,7 @@ export type Severity = "error" | "warn" | "info";
 export type ConverterKind = "sdi>hdmi" | "hdmi>sdi" | "sdi>audio" | "audio>sdi" | "down";
 export type IssueCode =
   | "convert" | "amp" | "spkline" | "sameplug" | "nofit" | "signal"
-  | "long" | "longpatch" | "longfiber" | "long4k" | "res4k" | "res4kmaybe" | "set-hd" | "unknown4k"
+  | "long" | "longpatch" | "longfiber" | "long4k" | "res4k" | "res4kmaybe" | "set-hd" | "unknown4k" | "hdonly"
   | "outout" | "inin" | "busy" | "patchend" | "halfconv" | "dupip" | "alone" | "nolength";
 
 export interface Fix { edgeId: string; kind: ConverterKind }
@@ -260,6 +260,18 @@ class Graph {
     if (inputs.some((f) => f === "4k" || f === "maybe")) return "maybe";
     return inputs.every((f) => f === "hd") ? "hd" : null;
   }
+  /** Equipos que pueden meter 4K en esta salida, a través de matrices, distribuidores y conversores. */
+  sources4k(e: End, seen = new Set<string>()): string[] {
+    const d = this.data.get(e.nodeId), p = this.port(e);
+    if (!d || !p || seen.has(e.nodeId) || isScaler(d)) return [];
+    const own = portFormat(d, p);
+    if (!PASS_THROUGH.has(d.deviceType)) return own === "4k" ? [e.nodeId] : [];
+    if (own === "hd") return [];
+    const next = new Set(seen).add(e.nodeId);
+    return this.cablesOf(e.nodeId)
+      .filter((x) => key(x.here) !== key(e) && VIDEO.has(this.signal(x.here)) && this.port(x.here)!.direction !== "output")
+      .flatMap((x) => { const r = this.run(x.cable); return this.sources4k(key(r.a) === key(x.here) ? r.b : r.a, next); });
+  }
 }
 
 // ─── Comprobar ───────────────────────────────────────────────────
@@ -281,7 +293,7 @@ export function check(input: CheckInput): Issue[] {
     if (cs.length > 1 && !p.multiConnect && !isAir(p, g.signal(end))) add("error", "busy", { p: g.name(end), n: cs.length }, cs, [end.nodeId]);
   }
 
-  const done = new Set<Cable>(), setHd = new Set<string>(), over4k: Cable[] = [], unknown = new Set<string>();
+  const done = new Set<Cable>(), setHd = new Set<string>(), over4k: Cable[] = [], unknown = new Set<string>(), hdOnly = new Set<string>();
   for (const cable of g.cables) {
     if (done.has(cable)) continue;
     const run = g.run(cable);
@@ -317,9 +329,10 @@ export function check(input: CheckInput): Issue[] {
     if (sound && VIDEO.has(sa) && (flow === "4k" || flow === "maybe")) {
       const d = g.data.get(b.nodeId)!, dest = isScaler(d) ? "4k" : portFormat(d, pb);
       if (dest === "hd" && is4k) add(flow === "4k" ? "error" : "warn", flow === "4k" ? "res4k" : "res4kmaybe", names, run.cables, [], sa === "sdi" && sb === "sdi" ? canFix(run.cables, "down") : undefined);
-      else if (dest === "hd" && flow === "4k") setHd.add(a.nodeId);
+      else if (dest === "hd") g.sources4k(a).forEach((id) => setHd.add(id));
       else if (dest === null && is4k) unknown.add(b.nodeId);
-    }
+    } else if (sound && is4k && VIDEO.has(sa) && flow === null && portFormat(g.data.get(b.nodeId)!, pb) === "hd"
+      && ![a, b].some((e) => isScaler(g.data.get(e.nodeId)!))) hdOnly.add(b.nodeId); // con un conversor delante ya está resuelto
 
     // 3. Distancia: a través de un panel se suman los tramos
     const total = run.cables.reduce((s, c) => s + (c.length ?? 0), 0);
@@ -339,6 +352,8 @@ export function check(input: CheckInput): Issue[] {
     if (used.length && has("input") !== has("output")) add("warn", "halfconv", { a: label(id) }, [], [id]);
   }
   for (const [ip, ports] of findDuplicateIps(input.nodes)) add("warn", "dupip", { ip, l: [...new Set(ports.map((p) => p.deviceLabel))].join(", ") }, [], [...new Set(ports.map((p) => p.nodeId))]);
+
+  if (hdOnly.size) add("warn", "hdonly", { l: [...hdOnly].map(label).join(", ") }, [], [...hdOnly]);
 
   // 5. Recordatorios
   if (setHd.size) add("info", "set-hd", { l: [...setHd].map(label).join(", ") }, [], [...setHd]);

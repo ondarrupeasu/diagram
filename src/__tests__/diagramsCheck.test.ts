@@ -158,6 +158,15 @@ describe("HD y 4K", () => {
     expect(codes([cam4k(), camHd(), router(), mixHd()], [wire("cam/out", "r/i1"), wire("chd/out", "r/i2"), out], "4k")).toEqual(["res4kmaybe"]);
     expect(codes([camHd(), router(), mixHd()], [wire("chd/out", "r/i1"), out], "4k")).toEqual([]);
   });
+  it("en HD recuerda las cámaras 4K aunque pasen por una matriz", () => {
+    const set = run([cam4k(), camHd(), router(), mixHd()], [wire("cam/out", "r/i1"), wire("chd/out", "r/i2"), wire("r/o1", "mix/in1")]).find((i) => i.code === "set-hd");
+    expect(set?.nodeIds).toEqual(["cam"]);
+  });
+  it("en 4K avisa de los equipos que solo trabajan en HD aunque no se sepa qué les llega", () => {
+    const s = spot as unknown as SchematicFile, hd = run(s.nodes, s.edges, "4k").filter((i) => i.code === "hdonly");
+    expect(hd.map((i) => i.args.l)).toEqual(["ATEM Mini Pro"]);
+    expect(codes(s.nodes, s.edges)).toEqual([]);
+  });
   it("si la ficha no dice si admite 4K, lo dice en vez de callar", () => {
     const m = dev("m", "Monitor", "monitor", [["i", "sdi", "input", "bnc"]]);
     expect(codes([cam4k(), m], [wire("cam/out", "m/i")], "4k")).toEqual([]);

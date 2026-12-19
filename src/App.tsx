@@ -1981,7 +1981,7 @@ function SchematicCanvas() {
           {/* ✕ to dismiss the minimap; restore via View ▸ Minimap. Sits at the
               minimap's top-right corner (both anchored bottom-left, 15px margin;
               the 200×150 box puts its top-right at +182/-132 from that origin). (#210) */}
-          <Panel position="bottom-left">
+          <Panel position="bottom-left" data-mobile-hide>
             <button
               onClick={() => setShowMinimap(false)}
               title="Hide minimap (restore via View ▸ Minimap)"

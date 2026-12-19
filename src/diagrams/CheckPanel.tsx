@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useState, type CSSProperties } from "react";
 import { useReactFlow } from "@xyflow/react";
 import { useSchematicStore } from "../store";
 import { connectorLabel, signalLabel } from "../typeRegistry";
@@ -10,6 +10,16 @@ import { useCheck } from "./state";
 
 const COLORS: Record<Severity, string> = { error: "#e5484d", warn: "#f5a524", info: "#8b95a5" };
 
+/** Por debajo de 1024 px el panel sale abajo, sobre el 45 % de la pantalla: el esquema se encaja en lo que queda libre. */
+const isNarrow = () => window.innerWidth < 1024;
+const SHEET = 0.45;
+const freeArea = (margin: number) => (isNarrow()
+  ? { top: "24px", x: "16px", bottom: `${Math.round(window.innerHeight * SHEET) + 24}px` } as const
+  : margin);
+
+/** La explicación recién abierta, a la vista aunque el aviso esté al final de la lista. */
+const reveal = (el: HTMLElement | null) => el?.scrollIntoView({ block: "nearest" });
+
 /** Botones de la barra superior. */
 export function CheckButton() {
   const { open, setOpen, flowOn, setFlowOn, lang } = useCheck();
@@ -19,14 +29,14 @@ export function CheckButton() {
       onClick={() => setFlowOn(!flowOn)}
       aria-pressed={flowOn}
       title={TEXTS[lang].ui.flowHint}
-      className={`px-3 py-1 text-xs font-semibold rounded border transition-colors cursor-pointer whitespace-nowrap ${flowOn ? "border-blue-600 bg-blue-600 text-white" : "border-[var(--color-border)] text-[var(--color-text)] hover:bg-[var(--color-surface-hover)]"}`}
+      className={`px-2 sm:px-3 py-1 text-xs font-semibold rounded border transition-colors cursor-pointer whitespace-nowrap ${flowOn ? "border-blue-600 bg-blue-600 text-white" : "border-[var(--color-border)] text-[var(--color-text)] hover:bg-[var(--color-surface-hover)]"}`}
     >
       ⇢ {TEXTS[lang].ui.flow}
     </button>
     <button
       onClick={() => setOpen(!open)}
       aria-pressed={open}
-      className="px-3 py-1 text-xs font-semibold rounded bg-blue-600 text-white hover:bg-blue-700 transition-colors cursor-pointer whitespace-nowrap"
+      className="px-2 sm:px-3 py-1 text-xs font-semibold rounded bg-blue-600 text-white hover:bg-blue-700 transition-colors cursor-pointer whitespace-nowrap"
     >
       ✓ {TEXTS[lang].ui.check}
     </button>
@@ -92,6 +102,13 @@ function OpenPanel() {
   const faults = issues.filter((i) => i.severity !== "info").length;
   const empty = !drawing.nodes.some((n) => n.type === "device");
 
+  useEffect(() => {
+    if (!isNarrow() && !window.matchMedia("(pointer: coarse)").matches) return;
+    // El lienzo cambia de tamaño al abrirse el panel: se encaja cuando ya lo sabe.
+    const id = setTimeout(() => void rf.fitView({ duration: 300, padding: freeArea(0.1) }), 100);
+    return () => clearTimeout(id);
+  }, [rf]);
+
   const show = (issue: Issue) => {
     const s = useSchematicStore.getState(), ids = new Set(issue.edgeIds);
     const focus = new Set(issue.nodeIds);
@@ -100,7 +117,7 @@ function OpenPanel() {
       nodes: s.nodes.map((n) => ({ ...n, selected: issue.nodeIds.includes(n.id) })),
       edges: s.edges.map((e) => ({ ...e, selected: ids.has(e.id) })),
     });
-    void rf.fitView({ nodes: [...focus].map((id) => ({ id })), duration: 300, padding: 0.25, maxZoom: 1.2 });
+    void rf.fitView({ nodes: [...focus].map((id) => ({ id })), duration: 300, padding: freeArea(0.25), maxZoom: 1.2 });
   };
   const toggle = (issue: Issue) => {
     if (openId === issue.id) return setOpenId(null);
@@ -127,7 +144,7 @@ function OpenPanel() {
                 {what}
               </button>
               {isOpen && (
-                <div className="px-2 pb-2 text-xs leading-relaxed text-[var(--color-text)]">
+                <div ref={reveal} className="px-2 pb-2 text-xs leading-relaxed text-[var(--color-text)]">
                   <p className="mb-1.5"><strong>{t.why}:</strong> {why}</p>
                   <p className="mb-2"><strong>{t.how}:</strong> {how}</p>
                   <div className="flex flex-wrap gap-1.5">
@@ -151,7 +168,8 @@ function OpenPanel() {
 
   return (
     <aside data-print-hide aria-label={t.title} lang={lang}
-      className="w-80 max-w-full shrink-0 h-full flex flex-col bg-[var(--color-surface)] border-l border-[var(--color-border)]">
+      style={{ "--sheet": `${SHEET * 100}dvh` } as CSSProperties}
+      className="fixed inset-x-0 bottom-0 z-40 h-[var(--sheet)] border-t shadow-2xl lg:static lg:z-auto lg:w-80 lg:shrink-0 lg:h-full lg:border-t-0 lg:border-l lg:shadow-none flex flex-col bg-[var(--color-surface)] border-[var(--color-border)]">
       <header className="flex items-center justify-between gap-2 px-3 py-2 border-b border-[var(--color-border)]">
         <h2 className="text-sm font-semibold text-[var(--color-text-heading)]">{t.title}</h2>
         <button onClick={() => setOpen(false)} aria-label={t.close} title={t.close} className="px-1.5 text-lg leading-none text-[var(--color-text-muted)] hover:text-[var(--color-text)] cursor-pointer">×</button>

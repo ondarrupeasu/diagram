@@ -807,7 +807,7 @@ export default function MenuBar() {
         <div className="flex items-center">
           <div className="flex items-center gap-2 px-3 shrink-0">
             <img src="/favicon.svg" alt="" className="w-5 h-5" />
-            <span className="text-xs font-semibold text-[var(--color-text-heading)] tracking-tight">
+            <span className="hidden lg:inline text-xs font-semibold text-[var(--color-text-heading)] tracking-tight">
               {NAME}
             </span>
           </div>
@@ -835,7 +835,7 @@ export default function MenuBar() {
         </div>
 
         {/* Center: schematic name */}
-        <div className="flex-1 flex justify-center">
+        <div className="flex-1 min-w-0 flex justify-center">
           {editingName ? (
             <input
               className="bg-transparent text-[var(--color-text-heading)] text-sm font-semibold outline-none border-b border-blue-500 max-w-[200px] text-center"
@@ -849,9 +849,9 @@ export default function MenuBar() {
               autoFocus
             />
           ) : (
-            <span className="flex items-center gap-1.5">
+            <span className="flex min-w-0 items-center gap-1.5">
               <span
-                className="text-sm font-semibold text-[var(--color-text-heading)] cursor-pointer hover:text-blue-600 transition-colors"
+                className="truncate text-sm font-semibold text-[var(--color-text-heading)] cursor-pointer hover:text-blue-600 transition-colors"
                 onDoubleClick={() => {
                   setNameValue(schematicName);
                   setEditingName(true);
@@ -916,7 +916,7 @@ export default function MenuBar() {
             </svg>
           </button>
           <div className="w-px h-5 bg-[var(--color-border)] mx-1" />
-          <AlignmentMenu />
+          <span className="hidden lg:contents"><AlignmentMenu /></span>
           <CheckButton />
           <div className="w-px h-5 bg-[var(--color-border)] mx-1" />
           <button
@@ -946,9 +946,11 @@ export default function MenuBar() {
         <span className="text-sm font-semibold text-[var(--color-text-heading)] truncate mx-3 flex-1 text-center">
           {schematicName}
         </span>
+        <div className="flex shrink-0 gap-1"><CheckButton /></div>
         <button
           onClick={() => setMobileMenuOpen(true)}
-          className="p-1 rounded hover:bg-[var(--color-surface-hover)] transition-colors text-[var(--color-text)]"
+          aria-label="Menu"
+          className="ml-1 p-1 rounded hover:bg-[var(--color-surface-hover)] transition-colors text-[var(--color-text)]"
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round">
             <line x1="4" y1="6" x2="20" y2="6" />
@@ -1046,9 +1048,11 @@ export default function MenuBar() {
           </div>
 
           {/* Footer: user section */}
-          <div className="border-t border-[var(--color-border)] px-4 py-3 shrink-0">
-            {ACCOUNT && <UserMenuButton />}
-          </div>
+          {ACCOUNT && (
+            <div className="border-t border-[var(--color-border)] px-4 py-3 shrink-0">
+              <UserMenuButton />
+            </div>
+          )}
         </div>
       )}
 
