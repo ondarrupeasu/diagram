@@ -1,6 +1,7 @@
 # Publica esta versión en https://diagrams.cinemafilmak.com. Sólo a mano: cada publicación lleva el OK de Alex.
 name: Publicar
-on: workflow_dispatch
+on:
+  workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages }
 jobs:
