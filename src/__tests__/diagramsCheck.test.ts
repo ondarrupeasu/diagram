@@ -195,6 +195,13 @@ describe("sentido de la señal", () => {
     const cam = dev("n", "NDI", "camera", [["o", "ndi", "output", "rj45"]]);
     expect(dir([cam, s("b")], [wire("n/o", "b/1-in", { signalType: "ndi" })])).toEqual(["forward"]);
   });
+  it("fibra de cámara entre dos tomas bidireccionales: ida y vuelta, también por un panel", () => {
+    const f = (id: string) => dev(id, id, "camera", [["1", "fiber", "bidirectional", "opticalcon"]]);
+    const p = dev("p", "Panel", "patch-panel", [["1", "custom", "passthrough", "opticalcon", { inheritsSignal: true }]]);
+    const fiber = { signalType: "fiber" as const };
+    expect(dir([f("a"), f("b")], [wire("a/1-out", "b/1-in", fiber)])).toEqual(["both"]);
+    expect(dir([f("a"), p, f("b")], [wire("a/1-out", "p/1-rear", fiber), wire("p/1-front", "b/1-in", fiber)])).toEqual(["both", "both"]);
+  });
   it("atraviesa paneles, esté dibujado como esté cada tramo", () => {
     const p = dev("p", "Panel", "patch-panel", [["1", "custom", "passthrough", "bnc", { inheritsSignal: true }]]);
     expect(dir([cam4k(), p, mix4k()], [wire("cam/out", "p/1-rear"), wire("p/1-front", "mix/in1")])).toEqual(["forward", "forward"]);

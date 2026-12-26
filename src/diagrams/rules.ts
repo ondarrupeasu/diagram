@@ -386,7 +386,8 @@ export function signalFlow(input: CheckInput): Map<string, Flow> {
     run.cables.forEach((c) => done.add(c));
     const aSends = pa.direction === "output" || pb.direction === "input";
     const bSends = pb.direction === "output" || pa.direction === "input";
-    const both = aSends === bSends && TWO_WAY.has(g.signal(run.a));
+    // Dos tomas bidireccionales (la fibra SMPTE de una cámara, p. ej.) también van en los dos sentidos.
+    const both = aSends === bSends && (TWO_WAY.has(g.signal(run.a)) || (pa.direction === "bidirectional" && pb.direction === "bidirectional"));
     for (const { cable: c, drawn } of g.trace(run, run.a)) {
       const f: Flow = both ? "both" : (bSends && !aSends) !== drawn ? "forward" : "back";
       for (const id of c.ids) flow.set(id, f);
